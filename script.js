@@ -27,7 +27,7 @@
       'about.intro':
         'Computer Science Engineer (WSTiE, 2012) with 14+ years' +
         ' of experience in technical/maintenance environments' +
-        ' (Oracle EBS, Tetama, backup & recovery) and an' +
+        ' (Oracle EBS, Teta ME, backup & recovery) and an' +
         ' AI-Assisted Engineering builder.',
       'about.specLabel': 'Core areas:',
       'about.spec1':
@@ -51,7 +51,7 @@
         ' cases, QA/UAT testing, and production rollout.',
       'about.why2':
         '🎯 Industrial & IT Support Background: Years in' +
-        ' manufacturing operations (Oracle EBS, Tetama, system' +
+        ' manufacturing operations (Oracle EBS, Teta ME, system' +
         ' backup/recovery) let me bridge operations and IT.',
       'about.why3':
         '🎯 Knowledge Sharing: I run the @xzar206 YouTube' +
@@ -176,7 +176,7 @@
       'about.intro':
         'Inżynier Informatyki (WSTiE, 2012) z ponad 14-letnim' +
         ' doświadczeniem w środowisku technicznym i Utrzymania' +
-        ' Ruchu (Oracle EBS, Tetama, backup/recovery) oraz' +
+        ' Ruchu (Oracle EBS, Teta ME, backup/recovery) oraz' +
         ' twórca narzędzi w modelu AI-Assisted Engineering.',
       'about.specLabel': 'Obszary praktyki:',
       'about.spec1':
@@ -200,7 +200,7 @@
         ' przypadków brzegowych, testy QA/UAT i wdrożenie.',
       'about.why2':
         '🎯 Doświadczenie UR i IT Support: Lata pracy w' +
-        ' środowisku produkcyjnym (Oracle EBS, Tetama, backup' +
+        ' środowisku produkcyjnym (Oracle EBS, Teta ME, backup' +
         ' i odzyskiwanie danych) pozwalają mi łączyć biznes i IT.',
       'about.why3':
         '🎯 Dzielenie się Wiedzą: Prowadzę kanał YouTube' +
@@ -331,7 +331,7 @@
       'about.title': 'whoami',
       'about.intro':
         '14+ yrs in industrial tech & IT support (Oracle EBS,' +
-        ' Tetama, backup/recovery). I design architecture,' +
+        ' Teta ME, backup/recovery). I design architecture,' +
         ' specs, and QA/UAT workflows in an AI-Assisted' +
         ' Engineering model.',
       'about.specLabel': 'root@skills:~$',
@@ -354,7 +354,7 @@
         ' integration.',
       'about.why2':
         '🎯 Production-Floor Context: Hands-on background in' +
-        ' plant maintenance (Oracle EBS, Tetama, backup &' +
+        ' plant maintenance (Oracle EBS, Teta ME, backup &' +
         ' recovery).',
       'about.why3':
         '🎯 Public Proof: @xzar206 on YouTube (185k+ views)' +
@@ -431,7 +431,7 @@
       'about.title': 'whoami',
       'about.intro':
         '14+ lat w technice/UR i wsparciu IT (Oracle EBS,' +
-        ' Tetama, backup/recovery). Projektuję architekturę,' +
+        ' Teta ME, backup/recovery). Projektuję architekturę,' +
         ' wymagania i testy QA/UAT w modelu AI-Assisted' +
         ' Engineering.',
       'about.specLabel': 'root@skills:~$',
@@ -454,7 +454,7 @@
         ' oraz integracji produkcyjnej.',
       'about.why2':
         '🎯 Kontekst Produkcyjny: Praktyka z zakładu' +
-        ' produkcyjnego (Oracle EBS, Tetama, backup i' +
+        ' produkcyjnego (Oracle EBS, Teta ME, backup i' +
         ' odzyskiwanie danych).',
       'about.why3':
         '🎯 Dowody w Sieci: Kanał YouTube @xzar206 (185k+' +
