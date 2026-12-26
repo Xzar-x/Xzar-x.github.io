@@ -13,70 +13,85 @@
      ========================================================== */
   const TRANSLATIONS = {
     en: {
-      'hero.badge':    'Developer & Automator',
-      'hero.title1':   'Building the Web.',
-      'hero.title2':   'Automating the Rest.',
+      'hero.badge':    'IT Engineer · AI-Assisted Builder',
+      'hero.title1':   'Designing IT Systems.',
+      'hero.title2':   'Automating Workflows.',
       'hero.subtitle':
-        'From pixel-perfect WordPress sites to intelligent' +
-        ' Python bots and hardened security scripts' +
-        ' — I ship solutions that work.',
+        'From industrial maintenance tools and web apps to' +
+        ' Python automation and security testing — I turn' +
+        ' real-world problems into working solutions.',
       'hero.cta': 'See What I Do ↓',
 
       'about.tag':   'About',
       'about.title': 'About Me',
       'about.intro':
-        'Hi! I\'m a developer with 15 years of experience.' +
-        ' I don\'t learn on your project' +
-        ' — I deliver ready, proven solutions.',
-      'about.specLabel': 'I specialize in:',
+        'Computer Science Engineer (WSTiE, 2012) with 14+ years' +
+        ' of experience in technical/maintenance environments' +
+        ' (Oracle EBS, Tetama, backup & recovery) and an' +
+        ' AI-Assisted Engineering builder.',
+      'about.specLabel': 'Core areas:',
       'about.spec1':
-        '✅ Professional Websites & Stores: I build fast,' +
-        ' modern sites that sell (WordPress, Wix, Custom).',
+        '✅ Architecture & AI-Assisted Delivery: I define' +
+        ' requirements, system architecture, and business logic' +
+        ' (TPM/maintenance tools, web apps, WordPress), shipping' +
+        ' working software with AI agents.',
       'about.spec2':
-        '✅ Repair & Optimization: Something broken?' +
-        ' Slow site? I fix issues others can\'t handle.',
+        '✅ Automation & Integrations: I streamline workflows' +
+        ' using Python, Bash, REST APIs, webhooks, and' +
+        ' no-code/low-code platforms (Make, Tally, CRM).',
       'about.spec3':
-        '✅ Data Security: I guarantee your site and' +
-        ' customer data are safe (security audits, GDPR).',
-      'about.whyLabel': 'Why work with me?',
+        '✅ Cybersecurity & QA/UAT: Hands-on security testing' +
+        ' and vulnerability analysis (Hack The Box Rank:' +
+        ' Professional, 40 Academy badges) paired with' +
+        ' thorough QA/UAT validation.',
+      'about.whyLabel': 'How I work:',
       'about.why1':
-        '🎯 Quality Guarantee: I code "clean"' +
-        ' — your site will work for years.',
+        '🎯 Requirements Architect & Tester: Instead of writing' +
+        ' boilerplate manually, I own the specification, edge' +
+        ' cases, QA/UAT testing, and production rollout.',
       'about.why2':
-        '🎯 Communication: I speak human, not tech jargon.',
+        '🎯 Industrial & IT Support Background: Years in' +
+        ' manufacturing operations (Oracle EBS, Tetama, system' +
+        ' backup/recovery) let me bridge operations and IT.',
       'about.why3':
-        '🎯 Invoice: Of course I issue a VAT invoice' +
-        ' (via Useme).',
+        '🎯 Knowledge Sharing: I run the @xzar206 YouTube' +
+        ' channel (185k+ views) and maintain open-source' +
+        ' tooling on GitHub.',
       'about.ctaText':
-        'Check my portfolio below (FocusTrader)' +
-        ' — it\'s proof I can build advanced systems.' +
-        ' Your project will be in good hands too.',
+        'Explore my projects below — from the industrial PONAR' +
+        ' Maintenance Manager & TPM and FocusTrader to CLI' +
+        ' security utilities and workflow automations.',
 
-      'stats.years':        'Years Experience',
-      'stats.projects':     'Projects Delivered',
-      'stats.satisfaction': 'Client Satisfaction',
-      'stats.rating':       'Useme Rating',
+      'stats.years':    'Years in Tech & Maint.',
+      'stats.projects': 'Portfolio Projects',
+      'stats.htb':      'Hack The Box Machines',
+      'stats.yt':       'YouTube Views',
 
-      'services.tag':   'Services',
+      'services.tag':   'Competencies',
       'services.title': 'What I Bring to the Table',
-      'services.web.title': 'WordPress & Web Sites',
+      'services.web.title': 'Business & Maintenance Tools',
       'services.web.desc':
-        'Custom themes, blazing-fast performance tuning,' +
-        ' e-commerce setups and full-stack web solutions' +
-        ' tailored to your brand.',
-      'services.bots.title': 'Bots & Automation',
+        'TPM & lubrication management systems, offline-capable' +
+        ' web/PWA apps, and custom WordPress setups designed' +
+        ' from real operational needs.',
+      'services.bots.title': 'Automation & API Integrations',
       'services.bots.desc':
-        'Python & Bash scripts that automate repetitive' +
-        ' tasks, scrape data, integrate APIs and keep' +
-        ' your workflow humming 24/7.',
-      'services.sec.title': 'Cybersecurity & Scripts',
+        'Python & Bash scripts, REST API integrations,' +
+        ' webhooks, and Make workflows that eliminate manual,' +
+        ' repetitive tasks.',
+      'services.sec.title': 'Cybersecurity & QA',
       'services.sec.desc':
-        'Penetration testing, security auditing,' +
-        ' hardening scripts and custom tooling to keep' +
-        ' your infrastructure locked down.',
+        'HTB Rank: Professional (40 Academy badges),' +
+        ' vulnerability analysis, security tooling, and' +
+        ' structured QA/UAT testing before deployment.',
 
       'projects.tag':   'Projects',
       'projects.title': 'My Projects',
+      'projects.ponar.desc':
+        'Digital lubrication database (113 KŚT machines, 84' +
+        ' lubricants) migrated from Excel/VBA plus a TPM' +
+        ' instruction & A4 PDF checklist generator deployed in' +
+        ' a manufacturing plant.',
       'projects.shadowmap.desc':
         'Automated recon & reporting toolkit for Bug' +
         ' Bounty hunting. Reconnaissance, enumeration' +
@@ -121,11 +136,12 @@
       'links.tag':   'Connect',
       'links.title': 'Find Me Online',
 
-      'hire.title':    'Ready to Work Together?',
+      'hire.title':    'Open to IT Collaboration',
       'hire.subtitle':
-        'Let\'s turn your idea into reality. Click below' +
-        ' to send me a project brief on Useme.',
-      'hire.btn': '🚀 Hire Me',
+        'Looking for an IT Engineer combining' +
+        ' production/maintenance domain experience, automation,' +
+        ' and security testing? Send me a message.',
+      'hire.btn': '📩 Get in Touch',
 
       'contact.tag':     'Contact',
       'contact.title':   'Get In Touch',
@@ -146,75 +162,85 @@
       'nav.contact':   'Contact',
     },
     pl: {
-      'hero.badge':    'Developer & Automatyk',
-      'hero.title1':   'Buduję Web.',
-      'hero.title2':   'Automatyzuję Resztę.',
+      'hero.badge':    'Inżynier Informatyki · AI-Assisted Builder',
+      'hero.title1':   'Projektuję Systemy IT.',
+      'hero.title2':   'Automatyzuję Procesy.',
       'hero.subtitle':
-        'Od perfekcyjnych stron WordPress po inteligentne' +
-        ' boty Python i skrypty bezpieczeństwa' +
-        ' — dostarczam rozwiązania, które działają.',
-      'hero.cta': 'Zobacz Co Robię ↓',
+        'Od narzędzi wsparcia produkcji/UR i aplikacji webowych' +
+        ' po automatyzację w Pythonie i testy bezpieczeństwa' +
+        ' — zamieniam realne problemy w działające rozwiązania.',
+      'hero.cta': 'Zobacz Kompetencje ↓',
 
       'about.tag':   'O mnie',
       'about.title': 'O mnie',
       'about.intro':
-        'Cześć! Jestem programistą z 15-letnim stażem.' +
-        ' Nie uczę się na Twoim zleceniu' +
-        ' — dostarczam gotowe, sprawdzone rozwiązania.',
-      'about.specLabel': 'Specjalizuję się w:',
+        'Inżynier Informatyki (WSTiE, 2012) z ponad 14-letnim' +
+        ' doświadczeniem w środowisku technicznym i Utrzymania' +
+        ' Ruchu (Oracle EBS, Tetama, backup/recovery) oraz' +
+        ' twórca narzędzi w modelu AI-Assisted Engineering.',
+      'about.specLabel': 'Obszary praktyki:',
       'about.spec1':
-        '✅ Profesjonalne Strony i Sklepy: Tworzę szybkie,' +
-        ' nowoczesne witryny, które sprzedają' +
-        ' (WordPress, Wix, Custom).',
+        '✅ Architektura i Wdrożenia AI-Assisted: Projektuję' +
+        ' wymagania, architekturę i logikę narzędzi biznesowych' +
+        ' (TPM/UR, aplikacje webowe, WordPress), dostarczając' +
+        ' gotowe rozwiązania we współpracy z AI.',
       'about.spec2':
-        '✅ Naprawa i Optymalizacja: Coś nie działa?' +
-        ' Strona wolno chodzi? Naprawiam błędy,' +
-        ' z którymi inni sobie nie radzą.',
+        '✅ Automatyzacja i Integracje: Usprawniam procesy za' +
+        ' pomocą Pythona, Basha, REST API, webhooków oraz' +
+        ' platform no-code/low-code (Make, Tally, CRM).',
       'about.spec3':
-        '✅ Bezpieczeństwo Danych: Gwarantuję, że' +
-        ' Twoja strona i dane klientów są bezpieczne' +
-        ' (audyty security, RODO).',
-      'about.whyLabel': 'Dlaczego warto ze mną współpracować?',
+        '✅ Cyberbezpieczeństwo i QA/UAT: Praktyczne testy' +
+        ' bezpieczeństwa i analiza podatności (Hack The Box' +
+        ' Rank: Professional, 40 odznak Academy) oraz' +
+        ' rygorystyczna weryfikacja QA/UAT.',
+      'about.whyLabel': 'Jak pracuję:',
       'about.why1':
-        '🎯 Gwarancja jakości: Koduję "czysto"' +
-        ' — strona będzie działać latami.',
+        '🎯 Rola Architekta i Testera: Zamiast pisać kod ręcznie' +
+        ' linijka po linijce, odpowiadam za specyfikację, obsługę' +
+        ' przypadków brzegowych, testy QA/UAT i wdrożenie.',
       'about.why2':
-        '🎯 Komunikacja: Mówię po ludzku,' +
-        ' nie technicznym żargonem.',
+        '🎯 Doświadczenie UR i IT Support: Lata pracy w' +
+        ' środowisku produkcyjnym (Oracle EBS, Tetama, backup' +
+        ' i odzyskiwanie danych) pozwalają mi łączyć biznes i IT.',
       'about.why3':
-        '🎯 Faktura: Oczywiście wystawiam fakturę VAT' +
-        ' (przez Useme).',
+        '🎯 Dzielenie się Wiedzą: Prowadzę kanał YouTube' +
+        ' (@xzar206, 185k+ wyświetleń) oraz rozwijam narzędzia' +
+        ' w portfolio na GitHubie.',
       'about.ctaText':
-        'Zobacz moje portfolio poniżej (FocusTrader)' +
-        ' — to dowód, że potrafię budować zaawansowane' +
-        ' systemy. Twój projekt też będzie' +
-        ' w dobrych rękach.',
+        'Sprawdź moje projekty poniżej — od przemysłowego' +
+        ' systemu PONAR Maintenance Manager & TPM i FocusTradera' +
+        ' po narzędzia CLI oraz automatyzacje procesów.',
 
-      'stats.years':        'Lat Doświadczenia',
-      'stats.projects':     'Projektów',
-      'stats.satisfaction': 'Zadowolonych Klientów',
-      'stats.rating':       'Ocena Useme',
+      'stats.years':    'lat w technice i UR',
+      'stats.projects': 'projektów w portfolio',
+      'stats.htb':      'maszyn Hack The Box',
+      'stats.yt':       'wyświetleń na YouTube',
 
-      'services.tag':   'Usługi',
-      'services.title': 'Co Mogę Ci Zaoferować',
-      'services.web.title': 'WordPress & Strony WWW',
+      'services.tag':   'Kompetencje',
+      'services.title': 'Obszary Kompetencji',
+      'services.web.title': 'Narzędzia Biznesowe i UR',
       'services.web.desc':
-        'Autorskie motywy, optymalizacja wydajności,' +
-        ' sklepy e-commerce i kompleksowe rozwiązania' +
-        ' webowe dopasowane do Twojej marki.',
-      'services.bots.title': 'Boty & Automatyzacja',
+        'Systemy TPM i zarządzania smarowaniem, aplikacje' +
+        ' webowe/PWA działające offline oraz witryny WordPress' +
+        ' projektowane pod realne potrzeby operacyjne.',
+      'services.bots.title': 'Automatyzacja i Integracje API',
       'services.bots.desc':
-        'Skrypty Python & Bash automatyzujące' +
-        ' powtarzalne zadania, scraping danych,' +
-        ' integracje API — Twój workflow działa 24/7.',
-      'services.sec.title': 'Cyberbezpieczeństwo & Skrypty',
+        'Skrypty Python i Bash, integracje REST API, webhooki' +
+        ' oraz scenariusze Make eliminujące powtarzalną pracę' +
+        ' ręczną.',
+      'services.sec.title': 'Cyberbezpieczeństwo i QA',
       'services.sec.desc':
-        'Testy penetracyjne, audyty bezpieczeństwa,' +
-        ' skrypty hardeningowe i narzędzia do ochrony' +
-        ' Twojej infrastruktury.',
+        'HTB Rank: Professional (40 odznak Academy), analiza' +
+        ' podatności, narzędzia security oraz uporządkowane' +
+        ' testy QA/UAT przed wdrożeniem.',
 
       'projects.tag':   'Projekty',
       'projects.title': 'Moje Projekty',
+      'projects.ponar.desc':
+        'Cyfrowa baza smarowania (113 maszyn KŚT, 84 środki)' +
+        ' zmigrowana z Excel/VBA oraz system generowania kart' +
+        ' instrukcji i checklist TPM (PDF A4) wdrożone w' +
+        ' zakładzie produkcyjnym.',
       'projects.shadowmap.desc':
         'Zautomatyzowany toolkit rekonesansu i' +
         ' raportowania do Bug Bounty. Skanowanie,' +
@@ -259,11 +285,12 @@
       'links.tag':   'Kontakt',
       'links.title': 'Znajdź Mnie Online',
 
-      'hire.title':    'Gotowy Na Współpracę?',
+      'hire.title':    'Zapraszam do Kontaktu',
       'hire.subtitle':
-        'Zamieńmy Twój pomysł w rzeczywistość. Kliknij' +
-        ' poniżej, aby wysłać mi brief projektu na Useme.',
-      'hire.btn': '🚀 Zatrudnij Mnie',
+        'Szukasz Inżyniera Informatyki łączącego doświadczenie' +
+        ' z produkcji/UR, automatyzację procesów i testy' +
+        ' bezpieczeństwa? Napisz przez formularz.',
+      'hire.btn': '📩 Przejdź do Kontaktu',
 
       'contact.tag':     'Kontakt',
       'contact.title':   'Napisz Do Mnie',
@@ -291,65 +318,74 @@
      ========================================================== */
   const DARK_OVERRIDES = {
     en: {
-      'hero.badge':    '> init xzar.exe',
-      'hero.title1':   'Exploiting the Web.',
-      'hero.title2':   'Automating the Rest.',
+      'hero.badge':    '> init xzar.sh --ai-assisted',
+      'hero.title1':   'Architecting Systems.',
+      'hero.title2':   'Automating Workflows.',
       'hero.subtitle':
-        'Python bots, hardened scripts, zero-day mindset' +
-        ' — shipping solutions that don\'t fail' +
-        ' under pressure.',
-      'hero.cta': './explore --what-i-do ↓',
+        'CS Engineer (WSTiE 2012), Python & Bash automation,' +
+        ' HTB Professional — turning real operational' +
+        ' problems into tested tools.',
+      'hero.cta': './explore --competencies ↓',
 
       'about.tag':   'whoami',
       'about.title': 'whoami',
       'about.intro':
-        '15 yrs in the terminal. I don\'t learn on your' +
-        ' project — I ship battle-tested code. First try.',
+        '14+ yrs in industrial tech & IT support (Oracle EBS,' +
+        ' Tetama, backup/recovery). I design architecture,' +
+        ' specs, and QA/UAT workflows in an AI-Assisted' +
+        ' Engineering model.',
       'about.specLabel': 'root@skills:~$',
       'about.spec1':
-        '✅ Web Deployment: Fast, hardened sites' +
-        ' — WordPress, custom stack, zero bloatware.',
+        '✅ Systems & TPM Tools: Architecture, specs, and' +
+        ' delivery of offline-first web apps (PONAR TPM),' +
+        ' WordPress, and internal utilities.',
       'about.spec2':
-        '✅ Debug & Patch: I fix what others can\'t.' +
-        ' Slow site? That\'s a vulnerability.',
+        '✅ Automation Pipelines: Python, Bash, REST APIs,' +
+        ' webhooks, and Make workflows replacing manual' +
+        ' Excel/VBA routines.',
       'about.spec3':
-        '✅ OpSec & Data: Security audits, GDPR' +
-        ' compliance, attack surface reduction.',
-      'about.whyLabel': 'Why hire this instance?',
+        '✅ SecOps & QA/UAT: HTB Rank: Professional (40' +
+        ' Academy badges), vulnerability analysis, and' +
+        ' rigorous pre-release testing.',
+      'about.whyLabel': 'cat ./workflow.txt',
       'about.why1':
-        '🎯 Clean code, zero tech debt' +
-        ' — your stack won\'t rot.',
+        '🎯 AI-Assisted Engineering: I focus on requirements,' +
+        ' edge cases, QA/UAT verification, and production' +
+        ' integration.',
       'about.why2':
-        '🎯 No jargon unless you want it.' +
-        ' Clear comms, always.',
+        '🎯 Production-Floor Context: Hands-on background in' +
+        ' plant maintenance (Oracle EBS, Tetama, backup &' +
+        ' recovery).',
       'about.why3':
-        '🎯 VAT invoice via Useme. Legit operator.',
+        '🎯 Public Proof: @xzar206 on YouTube (185k+ views)' +
+        ' and open repositories on GitHub.',
       'about.ctaText':
-        'FocusTrader in portfolio → advanced system,' +
-        ' built solo. Your project: same treatment.',
+        'Inspect ./projects below — PONAR TPM, FocusTrader,' +
+        ' ShadowMap, and more tools built and verified' +
+        ' end-to-end.',
 
-      'stats.years':        'yrs in terminal',
-      'stats.projects':     'payloads shipped',
-      'stats.satisfaction': 'zero fails',
-      'stats.rating':       'Useme score',
+      'stats.years':    'yrs in tech & UR',
+      'stats.projects': 'projects shipped',
+      'stats.htb':      'HTB machines pwned',
+      'stats.yt':       'YouTube views',
 
-      'services.tag':   'services.sh',
-      'services.title': './list-services --verbose',
-      'services.web.title': 'Web Deployment Stack',
+      'services.tag':   'competencies.sh',
+      'services.title': './list-competencies --verbose',
+      'services.web.title': 'Business & TPM Stack',
       'services.web.desc':
-        'Custom themes, performance hardening,' +
-        ' e-commerce pipelines — production-grade,' +
-        ' no bloat, fully auditable.',
-      'services.bots.title': 'Bots & Automation Scripts',
+        'Industrial maintenance databases, offline web/PWA' +
+        ' tools, and custom WordPress deployments tailored' +
+        ' to real operations.',
+      'services.bots.title': 'Automation & API Pipelines',
       'services.bots.desc':
-        'Python & Bash daemons — scraping, API' +
-        ' integration, task automation.' +
-        ' Runs 24/7. No babysitting.',
-      'services.sec.title': 'Pentesting & Hardening',
+        'Python & Bash scripts, REST API integrations,' +
+        ' webhooks, and Make scenarios removing repetitive' +
+        ' manual work.',
+      'services.sec.title': 'Security Testing & QA',
       'services.sec.desc':
-        'Recon, enumeration, exploit dev,' +
-        ' hardening scripts. I find the holes' +
-        ' before the adversary does.',
+        'HTB Rank: Professional, 40 Academy badges,' +
+        ' vulnerability mapping, and structured QA/UAT' +
+        ' testing.',
 
       'projects.tag':   'ls ~/projects',
       'projects.title': '~/projects $',
@@ -357,17 +393,18 @@
       'links.tag':   'locate --online',
       'links.title': 'locate xzar --network',
 
-      'hire.title':    'Ready to Deploy?',
+      'hire.title':    'Open Channel?',
       'hire.subtitle':
-        'Drop a project brief. I\'ll assess, quote,' +
-        ' execute. No fluff.',
-      'hire.btn': '🚀 ./hire-me --now',
+        'Recruiting for IT / Automation / Security or looking' +
+        ' to collaborate on systems? Ping me via the' +
+        ' contact form.',
+      'hire.btn': '📩 ./open-contact',
 
       'contact.tag':     'open_channel',
       'contact.title':   '> open_channel',
       'contact.name':    'IDENTIFIER',
       'contact.email':   'RETURN_ADDR',
-      'contact.subject': 'PAYLOAD_SUBJECT',
+      'contact.subject': 'SUBJECT',
       'contact.message': 'MESSAGE_BODY',
       'contact.send':    '📩 ./send --message',
 
@@ -381,69 +418,74 @@
     },
 
     pl: {
-      'hero.badge':    '> init xzar.exe',
-      'hero.title1':   'Deploying Web.',
-      'hero.title2':   'Automatyzuję Resztę.',
+      'hero.badge':    '> init xzar.sh --ai-assisted',
+      'hero.title1':   'Projektuję Systemy.',
+      'hero.title2':   'Automatyzuję Procesy.',
       'hero.subtitle':
-        'Boty Python, skrypty hardeningowe, mindset' +
-        ' zero-day — dostarczam rozwiązania które' +
-        ' nie padają pod presją.',
-      'hero.cta': './sprawdź-co-robię ↓',
+        'Inżynier Informatyki (WSTiE 2012), Python & Bash,' +
+        ' HTB Professional — zamieniam realne problemy' +
+        ' operacyjne w przetestowane narzędzia.',
+      'hero.cta': './sprawdź-kompetencje ↓',
 
       'about.tag':   'whoami',
       'about.title': 'whoami',
       'about.intro':
-        '15 lat w terminalu. Nie uczę się na Twoim' +
-        ' projekcie — dostarczam sprawdzony kod.' +
-        ' Za pierwszym razem.',
+        '14+ lat w technice/UR i wsparciu IT (Oracle EBS,' +
+        ' Tetama, backup/recovery). Projektuję architekturę,' +
+        ' wymagania i testy QA/UAT w modelu AI-Assisted' +
+        ' Engineering.',
       'about.specLabel': 'root@skills:~$',
       'about.spec1':
-        '✅ Web Deployment: Szybkie, zahardowane' +
-        ' serwisy — WordPress, custom stack,' +
-        ' zero bloatware.',
+        '✅ Systemy i Narzędzia TPM: Architektura, specyfikacja' +
+        ' i wdrożenia aplikacji offline web (PONAR TPM),' +
+        ' WordPress oraz narzędzi wewnętrznych.',
       'about.spec2':
-        '✅ Debug & Patch: Naprawiam to,' +
-        ' czego inni nie ogarniają.' +
-        ' Wolna strona? To podatność.',
+        '✅ Pipeline\'y Automatyzacji: Python, Bash, REST API,' +
+        ' webhooki i Make zastępujące ręczne procesy' +
+        ' Excel/VBA.',
       'about.spec3':
-        '✅ OpSec & Data: Audyty security, RODO,' +
-        ' redukcja attack surface.',
-      'about.whyLabel': 'Dlaczego ten instance?',
+        '✅ SecOps & QA/UAT: HTB Rank: Professional (40' +
+        ' odznak Academy), analiza podatności i rygorystyczne' +
+        ' testy przed wdrożeniem.',
+      'about.whyLabel': 'cat ./workflow.txt',
       'about.why1':
-        '🎯 Czysty kod, zero tech debt' +
-        ' — Twój stack nie będzie gnił.',
+        '🎯 AI-Assisted Engineering: Skupiam się na' +
+        ' wymaganiach, edge-case\'ach, weryfikacji QA/UAT' +
+        ' oraz integracji produkcyjnej.',
       'about.why2':
-        '🎯 Bez żargonu jeśli nie chcesz.' +
-        ' Czysta komunikacja, zawsze.',
+        '🎯 Kontekst Produkcyjny: Praktyka z zakładu' +
+        ' produkcyjnego (Oracle EBS, Tetama, backup i' +
+        ' odzyskiwanie danych).',
       'about.why3':
-        '🎯 Faktura VAT przez Useme. Legalny operator.',
+        '🎯 Dowody w Sieci: Kanał YouTube @xzar206 (185k+' +
+        ' wyświetleń) i publiczne repozytoria na GitHubie.',
       'about.ctaText':
-        'FocusTrader w portfolio → zaawansowany system,' +
-        ' zbudowany solo.' +
-        ' Twój projekt: to samo podejście.',
+        'Sprawdź ./projekty poniżej — PONAR TPM, FocusTrader,' +
+        ' ShadowMap i inne narzędzia zaprojektowane oraz' +
+        ' zweryfikowane end-to-end.',
 
-      'stats.years':        'lat w terminalu',
-      'stats.projects':     'deploymentów',
-      'stats.satisfaction': 'zero failów',
-      'stats.rating':       'ocena Useme',
+      'stats.years':    'lat w technice i UR',
+      'stats.projects': 'projektów w repo',
+      'stats.htb':      'maszyn HTB',
+      'stats.yt':       'wyświetleń YT',
 
-      'services.tag':   'services.sh',
-      'services.title': './lista-usług --verbose',
-      'services.web.title': 'Web Deployment Stack',
+      'services.tag':   'kompetencje.sh',
+      'services.title': './lista-kompetencji --verbose',
+      'services.web.title': 'Narzędzia Biznesowe & TPM',
       'services.web.desc':
-        'Autorskie motywy, hardening wydajności,' +
-        ' pipelines e-commerce — produkcyjny standard,' +
-        ' zero bloatu.',
-      'services.bots.title': 'Boty & Skrypty Automatyzacji',
+        'Przemysłowe bazy utrzymania ruchu, aplikacje web/PWA' +
+        ' działające offline i dedykowane wdrożenia WordPress' +
+        ' pod realne procesy.',
+      'services.bots.title': 'Automatyzacja & API Pipelines',
       'services.bots.desc':
-        'Daemony Python & Bash — scraping,' +
-        ' integracje API, automatyzacja zadań.' +
-        ' Działa 24/7. Bez nadzoru.',
-      'services.sec.title': 'Pentesting & Hardening',
+        'Skrypty Python i Bash, integracje REST API,' +
+        ' webhooki i scenariusze Make eliminujące ręczną,' +
+        ' powtarzalną pracę.',
+      'services.sec.title': 'Testy Security & QA',
       'services.sec.desc':
-        'Recon, enumeracja, exploit dev, skrypty' +
-        ' hardeningowe. Znajduję dziury zanim' +
-        ' zrobi to atakujący.',
+        'HTB Rank: Professional, 40 odznak Academy,' +
+        ' mapowanie podatności oraz uporządkowane testy' +
+        ' QA/UAT.',
 
       'projects.tag':   'ls ~/projekty',
       'projects.title': '~/projekty $',
@@ -451,17 +493,18 @@
       'links.tag':   'locate --online',
       'links.title': 'locate xzar --network',
 
-      'hire.title':    'Gotowy Na Deploy?',
+      'hire.title':    'Otwarty Kanał',
       'hire.subtitle':
-        'Wrzuć brief projektu. Ocenię, wycenię,' +
-        ' wykonam. Bez lania wody.',
-      'hire.btn': '🚀 ./zatrudnij-mnie --now',
+        'Rekrutujesz do IT / Automatyzacji / Security lub' +
+        ' chcesz porozmawiać o współpracy przy systemach?' +
+        ' Napisz przez formularz.',
+      'hire.btn': '📩 ./otwórz-kontakt',
 
       'contact.tag':     'open_channel',
       'contact.title':   '> open_channel',
       'contact.name':    'IDENTYFIKATOR',
       'contact.email':   'ADRES_ZWROTNY',
-      'contact.subject': 'TEMAT_PAYLOAD',
+      'contact.subject': 'TEMAT',
       'contact.message': 'TREŚĆ_WIADOMOŚCI',
       'contact.send':    '📩 ./wyślij --wiadomość',
 
