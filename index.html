@@ -32,7 +32,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="logo.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="logo.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="logo.png" />
-  <meta name="theme-color" content="#F6F5F0" />
+  <meta name="theme-color" content="#0E1014" />
   <link rel="manifest" href="manifest.json" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,7 +48,7 @@
   <header class="site-header" id="top">
     <div class="container site-header__inner">
       <a href="#top" class="brand">
-        <img src="logo.png" alt="" class="brand__logo" width="28" height="28" />
+        <img src="logo.png" alt="" class="brand__logo" width="30" height="30" />
         <span class="brand__name">Jarosław Koper</span>
       </a>
 
@@ -64,7 +64,6 @@
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Wybór języka">
           <button type="button" class="lang-switch__btn" data-set-lang="pl" aria-pressed="true">PL</button>
-          <span aria-hidden="true">/</span>
           <button type="button" class="lang-switch__btn" data-set-lang="en" aria-pressed="false">EN</button>
         </div>
 
@@ -89,11 +88,46 @@
   <main id="main-content">
     <section class="hero">
       <div class="container">
-        <h1 class="hero__title" data-i18n="hero.title">Strony internetowe, automatyzacje i naprawa systemów dla firm.</h1>
-        <p class="hero__lead" data-i18n="hero.lead">Tworzę lekkie strony i narzędzia webowe, automatyzuję powtarzalne procesy (Make, Python, API) oraz naprawiam i zabezpieczam istniejące serwisy. Konkretny zakres, testy przed wdrożeniem i faktura VAT przez Useme.</p>
-        <div class="hero__actions">
-          <a href="#contact" class="btn btn--primary" data-i18n="hero.ctaPrimary">Napisz w sprawie projektu</a>
-          <a href="#projects" class="btn btn--secondary" data-i18n="hero.ctaSecondary">Zobacz realizacje</a>
+        <div class="hero-grid">
+          <div class="hero__main">
+            <h1 class="hero__title" data-i18n="hero.title">Strony internetowe, automatyzacje i naprawa systemów dla firm.</h1>
+            <p class="hero__lead" data-i18n="hero.lead">Tworzę lekkie strony i narzędzia webowe, automatyzuję powtarzalne procesy (Make, Python, API) oraz naprawiam i zabezpieczam istniejące serwisy. Konkretny zakres, testy przed wdrożeniem i faktura VAT przez Useme.</p>
+            <div class="hero__actions">
+              <a href="#contact" class="btn btn--primary" data-i18n="hero.ctaPrimary">Napisz w sprawie projektu</a>
+              <a href="#projects" class="btn btn--secondary" data-i18n="hero.ctaSecondary">Zobacz realizacje</a>
+            </div>
+            <ul class="hero__meta">
+              <li data-i18n="hero.meta1">14+ lat w technice i IT</li>
+              <li data-i18n="hero.meta2">Wycena po krótkim briefie</li>
+              <li data-i18n="hero.meta3">Faktura VAT (Useme)</li>
+            </ul>
+          </div>
+
+          <aside class="hero-card">
+            <div class="hero-card__media">
+              <img src="photo.jpg" alt="Jarosław Koper" class="hero-card__photo" width="440" height="374" />
+            </div>
+            <div class="hero-card__body">
+              <div class="hero-card__head">
+                <p class="hero-card__name">Jarosław Koper</p>
+                <p class="hero-card__role" data-i18n="hero.cardRole">Inżynier Informatyki · Automatyzacja i web</p>
+              </div>
+              <dl class="hero-card__specs">
+                <div class="hero-card__spec">
+                  <dt data-i18n="hero.spec1.k">Zakres</dt>
+                  <dd data-i18n="hero.spec1.v">WordPress, PHP, Make, Python, API</dd>
+                </div>
+                <div class="hero-card__spec">
+                  <dt data-i18n="hero.spec2.k">Rozliczenie</dt>
+                  <dd data-i18n="hero.spec2.v">Faktura VAT przez Useme</dd>
+                </div>
+                <div class="hero-card__spec">
+                  <dt data-i18n="hero.spec3.k">Kontakt</dt>
+                  <dd><a href="mailto:jarek.koper8@gmail.com" class="hero-card__mail">jarek.koper8@gmail.com</a></dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
@@ -104,21 +138,43 @@
           <h2 class="section__title" data-i18n="services.title">Usługi</h2>
         </div>
 
-        <ol class="service-list">
-          <li class="service-row">
-            <span class="service-row__num">01</span>
-            <h3 class="service-row__title" data-i18n="services.s1.title">Strony internetowe i narzędzia webowe</h3>
-            <p class="service-row__desc" data-i18n="services.s1.desc">WordPress bez zbędnych wtyczek, dedykowane aplikacje PHP/JS oraz narzędzia firmowe działające także offline. Prosta obsługa treści i przejrzysty kod bez nadmiarowych zależności.</p>
+        <ol class="service-grid">
+          <li class="service-item">
+            <div class="service-item__top">
+              <span class="service-item__num">01</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <line x1="3" y1="9" x2="21" y2="9" />
+              </svg>
+            </div>
+            <h3 class="service-item__title" data-i18n="services.s1.title">Strony internetowe i narzędzia webowe</h3>
+            <p class="service-item__desc" data-i18n="services.s1.desc">WordPress bez zbędnych wtyczek, dedykowane aplikacje PHP/JS oraz narzędzia firmowe działające także offline. Prosta obsługa treści i przejrzysty kod bez nadmiarowych zależności.</p>
+            <p class="service-item__stack">WordPress · ACF · PHP · JS</p>
           </li>
-          <li class="service-row">
-            <span class="service-row__num">02</span>
-            <h3 class="service-row__title" data-i18n="services.s2.title">Automatyzacje procesów i integracje</h3>
-            <p class="service-row__desc" data-i18n="services.s2.desc">Łączenie formularzy, CRM, generatorów PDF i poczty e-mail. Skrypty Python i Bash, webhooki, integracje REST API oraz scenariusze Make eliminujące ręczne przepisywanie danych.</p>
+          <li class="service-item">
+            <div class="service-item__top">
+              <span class="service-item__num">02</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="6" cy="6" r="2.5" />
+                <circle cx="18" cy="18" r="2.5" />
+                <path d="M8.5 6H14a4 4 0 0 1 4 4v5.5" />
+              </svg>
+            </div>
+            <h3 class="service-item__title" data-i18n="services.s2.title">Automatyzacje procesów i integracje</h3>
+            <p class="service-item__desc" data-i18n="services.s2.desc">Łączenie formularzy, CRM, generatorów PDF i poczty e-mail. Skrypty Python i Bash, webhooki, integracje REST API oraz scenariusze Make eliminujące ręczne przepisywanie danych.</p>
+            <p class="service-item__stack">Make · Python · REST API · Bash</p>
           </li>
-          <li class="service-row">
-            <span class="service-row__num">03</span>
-            <h3 class="service-row__title" data-i18n="services.s3.title">Naprawa, optymalizacja i bezpieczeństwo stron</h3>
-            <p class="service-row__desc" data-i18n="services.s3.desc">Usuwanie awarii, przyśpieszanie wolnych serwisów, przegląd konfiguracji i podstawowych podatności oraz rzetelne testy QA/UAT przed publikacją zmian.</p>
+          <li class="service-item">
+            <div class="service-item__top">
+              <span class="service-item__num">03</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="service-item__title" data-i18n="services.s3.title">Naprawa, optymalizacja i bezpieczeństwo stron</h3>
+            <p class="service-item__desc" data-i18n="services.s3.desc">Usuwanie awarii, przyśpieszanie wolnych serwisów, przegląd konfiguracji i podstawowych podatności oraz rzetelne testy QA/UAT przed publikacją zmian.</p>
+            <p class="service-item__stack" data-i18n="services.s3.stack">Audyt · Optymalizacja · QA/UAT</p>
           </li>
         </ol>
 
@@ -140,8 +196,7 @@
               aria-selected="true"
               aria-controls="panel-business"
               data-tab="business"
-              data-i18n="projects.tabBusiness"
-            >Realizacje i automatyzacje</button>
+            ><span data-i18n="projects.tabBusiness">Realizacje i automatyzacje</span><span class="tab-btn__count">5</span></button>
             <button
               type="button"
               class="tab-btn"
@@ -150,8 +205,7 @@
               aria-selected="false"
               aria-controls="panel-oss"
               data-tab="oss"
-              data-i18n="projects.tabOss"
-            >Open Source, Security &amp; Trading</button>
+            ><span data-i18n="projects.tabOss">Open Source, Security &amp; Trading</span><span class="tab-btn__count">5</span></button>
           </div>
         </div>
 
@@ -166,7 +220,12 @@
             <div class="project-row__meta">
               <h3 class="project-row__title">Leady na autopilocie</h3>
               <span class="project-row__status" data-i18n="projects.statusClient">Wdrożenie klienckie</span>
-              <p class="project-row__tags">Make · Tally · PDFMonkey · MailerLite</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">Make</li>
+                <li class="tag">Tally</li>
+                <li class="tag">PDFMonkey</li>
+                <li class="tag">MailerLite</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.autopilot.desc">Automatyzacja lead magnet dla coacha liderskiego: quiz diagnostyczny (Tally) → scoring (Make) → spersonalizowany raport PDF (PDFMonkey) → e-mail do uczestnika → zapis do CRM (MailerLite). Cały proces działa bez ręcznej obsługi.</p>
           </article>
@@ -181,7 +240,11 @@
                   </svg>
                 </a>
               </h3>
-              <p class="project-row__tags">WordPress · ACF · PHP</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">WordPress</li>
+                <li class="tag">ACF</li>
+                <li class="tag">PHP</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.zdrowie.desc">Potrzeba lekkiego serwisu dla branży eko bez ciężkich page-builderów. Dedykowany motyw WordPress z zarządzaniem treścią przez ACF i czysty PHP. Szybkie ładowanie, prosta edycja i brak zbędnych wtyczek.</p>
           </article>
@@ -196,7 +259,11 @@
                   </svg>
                 </a>
               </h3>
-              <p class="project-row__tags">PHP · MySQL · RWD</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">PHP</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">RWD</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.edutools.desc">Brak prostego narzędzia do prowadzenia zajęć na tablicy interaktywnej. Aplikacja webowa w czystym PHP/MySQL z responsywnym układem pod duże ekrany. Wdrożona i na co dzień używana w szkole.</p>
           </article>
@@ -205,7 +272,11 @@
             <div class="project-row__meta">
               <h3 class="project-row__title">EchoSolver</h3>
               <span class="project-row__status" data-i18n="projects.statusDesktop">Narzędzie desktopowe</span>
-              <p class="project-row__tags">Python · NVDA · One-File EXE</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">Python</li>
+                <li class="tag">NVDA</li>
+                <li class="tag">One-File EXE</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.echosolver.desc">Bariera dostępności CAPTCHA dla osób niewidomych. Hybrydowe narzędzie w Pythonie (silnik lokalny i API) z obsługą czytnika ekranu NVDA, spakowane do pojedynczego pliku EXE. Działa bez ręcznej konfiguracji.</p>
           </article>
@@ -214,7 +285,11 @@
             <div class="project-row__meta">
               <h3 class="project-row__title">PONAR Maintenance Manager &amp; TPM</h3>
               <span class="project-row__status" data-i18n="projects.statusIndustrial">Wdrożenie produkcyjne</span>
-              <p class="project-row__tags">JavaScript · Offline Web · PDF A4</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">JavaScript</li>
+                <li class="tag">Offline Web</li>
+                <li class="tag">PDF A4</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.ponar.desc">Rozproszone arkusze Excel/VBA utrudniały codzienną pracę Utrzymania Ruchu. Migracja 113 maszyn KŚT i 84 środków smarnych do aplikacji offline w JS z generatorem kart instrukcji i list kontrolnych TPM w formacie PDF A4.</p>
           </article>
@@ -238,7 +313,10 @@
                   </svg>
                 </a>
               </h3>
-              <p class="project-row__tags">Python · CLI</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">Python</li>
+                <li class="tag">CLI</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.shadowmap.desc">Rozbite etapy rekonesansu w testach bug bounty. Narzędzie CLI w Pythonie łączące enumerację celów i automatyczne generowanie raportów. Krótszy czas przygotowania audytu w jednym poleceniu.</p>
           </article>
@@ -253,7 +331,10 @@
                   </svg>
                 </a>
               </h3>
-              <p class="project-row__tags">Python · Security</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">Python</li>
+                <li class="tag">Security</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.vulnmap.desc">Ręczne zbieranie wyników skanów podatności w sieci. Skrypt w Pythonie wspierający skanowanie, identyfikację i katalogowanie słabych punktów infrastruktury. Uporządkowana lista wykrytych zagrożeń do naprawy.</p>
           </article>
@@ -268,7 +349,10 @@
                   </svg>
                 </a>
               </h3>
-              <p class="project-row__tags">Python · CLI</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">Python</li>
+                <li class="tag">CLI</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.hashmap.desc">Konieczność szybkiego sprawdzania nieznanych skrótów w testach haseł. Narzędzie CLI w Pythonie do rozpoznawania typów hashy oraz uruchamiania ataków słownikowych i brute-force.</p>
           </article>
@@ -283,7 +367,10 @@
                   </svg>
                 </a>
               </h3>
-              <p class="project-row__tags">PHP · MySQL</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">PHP</li>
+                <li class="tag">MySQL</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.focustrader.desc">Potrzeba usystematyzowania analizy wykresów i kontroli ryzyka pozycji. Własna aplikacja webowa w PHP i MySQL wspierająca ocenę struktury rynku, filtrowanie setupów oraz dziennik pozycji.</p>
           </article>
@@ -298,7 +385,10 @@
                   </svg>
                 </a>
               </h3>
-              <p class="project-row__tags">Bash · GitHub Releases</p>
+              <ul class="project-row__tags" aria-label="Technologie">
+                <li class="tag">Bash</li>
+                <li class="tag">GitHub Releases</li>
+              </ul>
             </div>
             <p class="project-row__desc" data-i18n="projects.dotfiles.desc">Ryzyko utraty konfiguracji środowiska Linux po awarii lub zmianie sprzętu. Skrypt Bash pakujący i archiwizujący pliki konfiguracyjne do wersjonowanych wydań GitHub Releases jednym poleceniem.</p>
           </article>
@@ -313,12 +403,12 @@
         </div>
 
         <div class="about-grid">
-          <img src="photo.jpg" alt="Jarosław Koper" class="about__photo" width="240" height="300" loading="lazy" />
-
           <div class="about__body">
             <p data-i18n="about.p1">Jestem Inżynierem Informatyki (WSTiE, 2012) z ponad 14-letnim doświadczeniem technicznym w środowisku produkcyjnym, Utrzymaniu Ruchu (Oracle EBS, Teta ME, backup i odzyskiwanie danych) oraz wsparciu IT.</p>
             <p data-i18n="about.p2">W projektach odpowiadam za analizę problemu, architekturę rozwiązania, automatyzację, testy QA/UAT i wdrożenie. Praktyczne umiejętności z zakresu bezpieczeństwa rozwijam na Hack The Box (ranga Professional, 40 odznak Academy), co bezpośrednio przekłada się na jakość audytów i konfiguracji.</p>
+          </div>
 
+          <div class="facts-panel">
             <dl class="facts-list">
               <div class="facts-list__row">
                 <dt data-i18n="about.fact1.k">Wykształcenie</dt>
@@ -356,25 +446,46 @@
               <li class="link-list__item">
                 <a href="mailto:jarek.koper8@gmail.com" class="link-list__anchor">
                   <span class="link-list__label">Email</span>
-                  <span class="link-list__value">jarek.koper8@gmail.com</span>
+                  <span class="link-list__value-wrap">
+                    <span class="link-list__value">jarek.koper8@gmail.com</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="m3 7 9 6 9-6" />
+                    </svg>
+                  </span>
                 </a>
               </li>
               <li class="link-list__item">
                 <a href="https://github.com/Xzar-x" class="link-list__anchor" target="_blank" rel="noopener noreferrer">
                   <span class="link-list__label">GitHub</span>
-                  <span class="link-list__value">github.com/Xzar-x</span>
+                  <span class="link-list__value-wrap">
+                    <span class="link-list__value">github.com/Xzar-x</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10" />
+                    </svg>
+                  </span>
                 </a>
               </li>
               <li class="link-list__item">
                 <a href="https://youtube.com/@xzar206" class="link-list__anchor" target="_blank" rel="noopener noreferrer">
                   <span class="link-list__label">YouTube</span>
-                  <span class="link-list__value">youtube.com/@xzar206</span>
+                  <span class="link-list__value-wrap">
+                    <span class="link-list__value">youtube.com/@xzar206</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10" />
+                    </svg>
+                  </span>
                 </a>
               </li>
               <li class="link-list__item">
                 <a href="https://profile.hackthebox.com/profile/019dd54d-20b2-70a5-82a4-84a3a57f95a9" class="link-list__anchor" target="_blank" rel="noopener noreferrer">
                   <span class="link-list__label">Hack The Box</span>
-                  <span class="link-list__value">profile.hackthebox.com</span>
+                  <span class="link-list__value-wrap">
+                    <span class="link-list__value">profile.hackthebox.com</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10" />
+                    </svg>
+                  </span>
                 </a>
               </li>
             </ul>
