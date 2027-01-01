@@ -3,7 +3,7 @@
    Strategia: Cache First (zasoby statyczne)
    ============================================================ */
 
-const CACHE_NAME = 'xzar-x-v6';
+const CACHE_NAME = 'xzar-x-v7';
 
 /* Zasoby do pre-cache przy instalacji */
 const PRECACHE_ASSETS = [
@@ -11,6 +11,8 @@ const PRECACHE_ASSETS = [
   '/index.html',
   '/style.css',
   '/script.js',
+  '/logo-mark-64.png',
+  '/logo-mark.png',
   '/logo.png',
   '/photo.jpg',
   '/manifest.json',
