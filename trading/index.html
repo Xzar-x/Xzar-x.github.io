@@ -90,6 +90,20 @@
       font-variant-numeric: tabular-nums;
     }
 
+    .service-item__desc {
+      flex: 0 0 auto;
+    }
+
+    @media (min-width: 861px) {
+      .service-item__title {
+        min-height: 2.6em;
+      }
+
+      .service-item__desc {
+        min-height: 4.8em;
+      }
+    }
+
     .service-bullets {
       list-style: none;
       padding: 0;
@@ -335,7 +349,7 @@
               <li><code>clientOrderId</code> reconciliation (no blind retries, no double fills)</li>
               <li>Daily DD kill-switch, Telegram alerts &amp; systemd/Docker VPS setup</li>
             </ul>
-            <p class="service-item__stack">FastAPI · CCXT Pro · Telegram · Docker/systemd</p>
+            <p class="service-item__stack">FastAPI · CCXT Pro · Telegram · Docker</p>
           </li>
 
           <li class="service-item">
