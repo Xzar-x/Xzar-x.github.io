@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<!--
+  Trading Systems & Python Automation — Jarosław Koper
+  URL: https://xzar-x.github.io/trading/
+  Last updated: 2027-01-02
+-->
+<html lang="en" data-lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Jarosław Koper — Python Trading Bots, TradingView Webhooks &amp; Causal Backtesting</title>
+  <meta name="description" content="Production Python trading bots (CCXT Pro for Binance, Bybit UTA, MEXC), TradingView webhook execution with prop-firm risk fuses, and zero-look-ahead WFA backtesting. Fixed quotes in USD." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Jarosław Koper" />
+  <link rel="canonical" href="https://xzar-x.github.io/trading/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Python Trading Bots, TradingView Webhooks &amp; Honest Backtesting" />
+  <meta property="og:description" content="CCXT Pro execution bots for Binance, Bybit UTA &amp; MEXC, TradingView webhook bridges with Daily DD kill-switches, and causal WFA backtest audits." />
+  <meta property="og:image" content="https://xzar-x.github.io/preview.png" />
+  <meta property="og:url" content="https://xzar-x.github.io/trading/" />
+  <meta property="og:site_name" content="Jarosław Koper" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Python Trading Bots, TradingView Webhooks &amp; Honest Backtesting" />
+  <meta name="twitter:description" content="CCXT Pro execution bots for Binance, Bybit UTA &amp; MEXC, TradingView webhook bridges with Daily DD kill-switches, and causal WFA backtest audits." />
+  <meta name="twitter:image" content="https://xzar-x.github.io/preview.png" />
+
+  <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../logo-mark-64.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../logo-mark-64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../logo-mark.png" />
+  <meta name="theme-color" content="#0E1014" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .lang-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.35rem 0.7rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-link:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .package-meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem 0.75rem;
+      padding: 0.65rem 0.85rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .package-price {
+      font-family: var(--font-mono);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .package-eta {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .service-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      color: var(--ink-secondary);
+      font-size: 0.9rem;
+      line-height: 1.5;
+      flex: 1;
+    }
+
+    .service-bullets li {
+      position: relative;
+      padding-left: 1rem;
+    }
+
+    .service-bullets li::before {
+      content: '–';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-family: var(--font-mono);
+    }
+
+    .arch-flow {
+      margin-top: 2rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.35rem 1.5rem;
+    }
+
+    .arch-flow__label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      margin-bottom: 1rem;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .arch-flow__steps {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+
+    .arch-step {
+      position: relative;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.95rem 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      min-width: 0;
+    }
+
+    .arch-step:not(:last-child)::after {
+      content: '→';
+      position: absolute;
+      right: -0.68rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--accent);
+      font-family: var(--font-mono);
+      font-size: 0.9rem;
+      z-index: 2;
+    }
+
+    .arch-step__k {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .arch-step__title {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .arch-step__desc {
+      font-size: 0.82rem;
+      color: var(--ink-secondary);
+      line-height: 1.45;
+    }
+
+    .badge-muted {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--ink-secondary);
+    }
+
+    @media (max-width: 960px) {
+      .arch-flow__steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .arch-step::after {
+        display: none;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .arch-flow__steps {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="../" class="brand">
+        <img src="../logo-mark-64.png" srcset="../logo-mark-64.png 1x, ../logo-mark.png 2x" alt="" class="brand__logo" width="32" height="32" />
+        <span class="brand__name">Jarosław Koper</span>
+      </a>
+
+      <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="site-nav__list" id="nav-list">
+          <li><a href="#packages" class="site-nav__link">Packages</a></li>
+          <li><a href="#proof" class="site-nav__link">Proof of Work</a></li>
+          <li><a href="#standards" class="site-nav__link">Standards</a></li>
+          <li><a href="#contact" class="site-nav__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="../" class="lang-link">PL Site</a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-list"
+          aria-label="Open menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero__main">
+            <h1 class="hero__title">Python Trading Bots, TradingView Webhooks &amp; Honest Backtesting.</h1>
+            <p class="hero__lead">I build production execution bots using async Python and <code>ccxt.pro</code> (Binance, Bybit UTA, MEXC), connect TradingView alerts with prop-firm Daily DD kill-switches, and audit strategies with causal Walk-Forward Analysis so your backtest stops lying before real money hits the book.</p>
+            <div class="hero__actions">
+              <a href="#contact" class="btn btn--primary">Request a Fixed Quote</a>
+              <a href="#packages" class="btn btn--secondary">Packages &amp; Pricing</a>
+            </div>
+            <ul class="hero__meta">
+              <li>14+ yrs Systems &amp; IT</li>
+              <li>Binance · Bybit · MEXC (CCXT Pro)</li>
+              <li>Zero Look-Ahead Backtesting</li>
+              <li>Upwork Escrow · Wise · EU/US Invoice</li>
+            </ul>
+          </div>
+
+          <aside class="hero-card">
+            <div class="hero-card__media">
+              <img src="../photo.jpg" alt="Jarosław Koper" class="hero-card__photo" width="440" height="374" />
+            </div>
+            <div class="hero-card__body">
+              <div class="hero-card__head">
+                <p class="hero-card__name">Jarosław Koper</p>
+                <p class="hero-card__role">Trading Systems &amp; Python Automation Engineer</p>
+              </div>
+              <dl class="hero-card__specs">
+                <div class="hero-card__spec">
+                  <dt>Stack</dt>
+                  <dd>Python · asyncio · CCXT Pro · Optuna</dd>
+                </div>
+                <div class="hero-card__spec">
+                  <dt>Exchanges</dt>
+                  <dd>Binance · Bybit UTA · MEXC · FX CSV</dd>
+                </div>
+                <div class="hero-card__spec">
+                  <dt>Payment</dt>
+                  <dd>Upwork Escrow · Wise · EU/US Invoice</dd>
+                </div>
+                <div class="hero-card__spec">
+                  <dt>Contact</dt>
+                  <dd><a href="mailto:jarek.koper8@gmail.com" class="hero-card__mail">jarek.koper8@gmail.com</a></dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Packages &amp; Pricing</h2>
+        </div>
+
+        <ol class="service-grid">
+          <li class="service-item">
+            <div class="service-item__top">
+              <span class="service-item__num">01</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="6" cy="6" r="2.5" />
+                <circle cx="18" cy="18" r="2.5" />
+                <path d="M8.5 6H14a4 4 0 0 1 4 4v5.5" />
+              </svg>
+            </div>
+            <h3 class="service-item__title">TradingView Alert → Exchange Bot</h3>
+            <div class="package-meta">
+              <span class="package-price">$250–$450</span>
+              <span class="package-eta">3–5 days</span>
+            </div>
+            <p class="service-item__desc">Reliable webhook-to-execution bridge for futures or spot accounts, built to survive exchange timeouts and prop-firm rules.</p>
+            <ul class="service-bullets">
+              <li>Webhook receiver → Binance, Bybit UTA v5, or MEXC (CCXT Pro)</li>
+              <li>Dynamic risk-based sizing with SL/TP and market precision rounding</li>
+              <li><code>clientOrderId</code> reconciliation (no blind retries, no double fills)</li>
+              <li>Daily DD kill-switch, Telegram alerts &amp; systemd/Docker VPS setup</li>
+            </ul>
+            <p class="service-item__stack">FastAPI · CCXT Pro · Telegram · Docker/systemd</p>
+          </li>
+
+          <li class="service-item">
+            <div class="service-item__top">
+              <span class="service-item__num">02</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 3v18h18" />
+                <path d="m7 14 4-4 3 3 5-6" />
+              </svg>
+            </div>
+            <h3 class="service-item__title">Causal Backtest &amp; Anti-Overfitting Audit</h3>
+            <div class="package-meta">
+              <span class="package-price">$200–$400</span>
+              <span class="package-eta">2–4 days</span>
+            </div>
+            <p class="service-item__desc">Find out if a strategy actually holds an edge out-of-sample before risking capital or paying for another prop evaluation.</p>
+            <ul class="service-bullets">
+              <li>Port trading rules or PineScript logic into clean Python</li>
+              <li>Causal simulation: next-bar fills, fees, spread, slippage &amp; funding</li>
+              <li>Rolling Walk-Forward Analysis + multi-seed stability check</li>
+              <li>2× cost stress test &amp; clear HTML/Markdown verdict report</li>
+            </ul>
+            <p class="service-item__stack">Python · pandas · Optuna · WFA · Holdout OOS</p>
+          </li>
+
+          <li class="service-item">
+            <div class="service-item__top">
+              <span class="service-item__num">03</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="service-item__title">Custom Scanner, Risk Engine or Bot Fix</h3>
+            <div class="package-meta">
+              <span class="package-price">$150–$500</span>
+              <span class="package-eta">1–5 days</span>
+            </div>
+            <p class="service-item__desc">Targeted builds and debugging for traders who already have a bot or want automated multi-pair alerts without building from scratch.</p>
+            <ul class="service-bullets">
+              <li>Async multi-pair OHLCV/WebSocket scanner → Telegram, Discord, Webhook</li>
+              <li>Debug existing CCXT/API bots (auth, precision, rate limits, silent WS drops)</li>
+              <li>Add standalone Daily/Max DD fuses, cooldowns &amp; correlation guards</li>
+              <li>Small urgent fixes available as scoped fixed-price milestones</li>
+            </ul>
+            <p class="service-item__stack">asyncio · WebSockets · REST API · Unit Tests</p>
+          </li>
+        </ol>
+
+        <div class="arch-flow" aria-label="Typical execution architecture">
+          <p class="arch-flow__label">Typical Production Execution Flow</p>
+          <ol class="arch-flow__steps">
+            <li class="arch-step">
+              <span class="arch-step__k">01</span>
+              <span class="arch-step__title">TradingView / Signal</span>
+              <span class="arch-step__desc">Authenticated JSON webhook or async scanner with payload validation.</span>
+            </li>
+            <li class="arch-step">
+              <span class="arch-step__k">02</span>
+              <span class="arch-step__title">Risk &amp; Daily DD Guard</span>
+              <span class="arch-step__desc">Decimal position sizing, max concurrent slots, 4.5% daily / 9% total DD fuses.</span>
+            </li>
+            <li class="arch-step">
+              <span class="arch-step__k">03</span>
+              <span class="arch-step__title">CCXT Pro Execution</span>
+              <span class="arch-step__desc">Binance, Bybit UTA v5 &amp; MEXC with precision formatting and backoff.</span>
+            </li>
+            <li class="arch-step">
+              <span class="arch-step__k">04</span>
+              <span class="arch-step__title">Reconcile &amp; Telegram</span>
+              <span class="arch-step__desc"><code>clientOrderId</code> check before retry, state persistence &amp; real-time alerts.</span>
+            </li>
+          </ol>
+        </div>
+
+        <p class="section__note">Fixed-price quotes confirmed after a short written brief. Small diagnostic tasks or bug fixes start at $80–$150. Paid via Upwork Escrow, Wise, or EU/US invoice.</p>
+      </div>
+    </section>
+
+    <section class="section" id="proof">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Proof of Work</h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">VortexSMC — Async Execution &amp; Causal WFA Engine</h3>
+              <span class="project-row__status">Private Research System</span>
+              <ul class="project-row__tags" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">CCXT Pro</li>
+                <li class="tag">Optuna</li>
+                <li class="tag">135 Unit Tests</li>
+              </ul>
+            </div>
+            <p class="project-row__desc">End-to-end trading execution and research platform supporting Binance, Bybit UTA, and MEXC over async WebSockets with exponential backoff and silent-drop timeouts, <code>clientOrderId</code> order reconciliation, prop-firm risk fuses (4.5% daily / 9.0% total DD), rolling Walk-Forward Analysis with multi-seed consensus, 2× cost stress tests, frozen OOS holdouts, and 24/5 FX/CFD historical CSV evaluation. Covered by 135 passing unit tests verifying causality, gap handling, and cost accounting.</p>
+          </article>
+
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">
+                <a href="https://www.focustrader.pl" class="project-row__link" target="_blank" rel="noopener noreferrer">
+                  FocusTrader
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </h3>
+              <span class="project-row__status">Live Web App</span>
+              <ul class="project-row__tags" aria-label="Technologies">
+                <li class="tag">PHP</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">Webhooks</li>
+              </ul>
+            </div>
+            <p class="project-row__desc">Live web application for systematic chart review, setup filtering, webhook intake, and position journaling with structured risk tracking. Built to eliminate ad-hoc manual spreadsheets and inconsistent trade logging.</p>
+          </article>
+
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">Production Automation &amp; Security Tooling</h3>
+              <span class="badge-muted">Client &amp; Open Source</span>
+              <ul class="project-row__tags" aria-label="Technologies">
+                <li class="tag">Python</li>
+                <li class="tag">REST API</li>
+                <li class="tag">Linux</li>
+                <li class="tag">HTB Pro</li>
+              </ul>
+            </div>
+            <p class="project-row__desc">14+ years in production engineering and IT systems (B.Eng. Computer Science, 2012), plus client automation deliveries and public Python CLI tools on GitHub (<a href="https://github.com/Xzar-x/shadowmap" class="project-row__link" target="_blank" rel="noopener noreferrer">ShadowMap</a>, <a href="https://github.com/Xzar-x/vulnmap" class="project-row__link" target="_blank" rel="noopener noreferrer">VulnMap</a>). Hands-on security background (Hack The Box Rank: Professional, 40 Academy badges) directly improves webhook authentication, secrets handling, and VPS hardening.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="standards">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Engineering Standards</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about__body">
+            <p>Most freelance trading scripts look fine in a quick screen recording and break the first night volatility spikes, a WebSocket drops silently, or a broker rejects an unrounded lot size. Every build follows strict execution and validation rules designed around real capital constraints.</p>
+            <p>I do not sell "guaranteed winning strategies" or recycle your ideas. You keep full ownership of your strategy logic, parameters, and source code—NDA-friendly by default. If a backtest shows your setup loses money after realistic fees and slippage, you will see the exact numbers rather than a curve-fitted chart.</p>
+          </div>
+
+          <div class="facts-panel">
+            <dl class="facts-list">
+              <div class="facts-list__row">
+                <dt>Idempotency</dt>
+                <dd><code>clientOrderId</code> reconciliation before any retry so timeouts never open duplicate positions.</dd>
+              </div>
+              <div class="facts-list__row">
+                <dt>Precision</dt>
+                <dd><code>Decimal</code> risk math plus exchange <code>price_to_precision</code> / <code>amount_to_precision</code> checks.</dd>
+              </div>
+              <div class="facts-list__row">
+                <dt>Honest Tests</dt>
+                <dd>Strict causal fills, fees, spread, slippage, funding, and frozen holdout validation.</dd>
+              </div>
+              <div class="facts-list__row">
+                <dt>IP &amp; Privacy</dt>
+                <dd>100% client code &amp; strategy ownership. NDA-friendly; API keys stay strictly on your VPS.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-info__lead">Send a short summary of your exchange, signal source (TradingView, Python, CSV), and main goal or bug. I will reply with a concrete technical scope, timeline, and fixed USD quote. Billing via Upwork Escrow, Wise, or EU/US invoice.</p>
+
+            <ul class="link-list">
+              <li class="link-list__item">
+                <a href="mailto:jarek.koper8@gmail.com" class="link-list__anchor">
+                  <span class="link-list__label">Email</span>
+                  <span class="link-list__value-wrap">
+                    <span class="link-list__value">jarek.koper8@gmail.com</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="m3 7 9 6 9-6" />
+                    </svg>
+                  </span>
+                </a>
+              </li>
+              <li class="link-list__item">
+                <a href="https://github.com/Xzar-x" class="link-list__anchor" target="_blank" rel="noopener noreferrer">
+                  <span class="link-list__label">GitHub</span>
+                  <span class="link-list__value-wrap">
+                    <span class="link-list__value">github.com/Xzar-x</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10" />
+                    </svg>
+                  </span>
+                </a>
+              </li>
+              <li class="link-list__item">
+                <a href="https://youtube.com/@xzar206" class="link-list__anchor" target="_blank" rel="noopener noreferrer">
+                  <span class="link-list__label">YouTube</span>
+                  <span class="link-list__value-wrap">
+                    <span class="link-list__value">@xzar206 · 185k+ views</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10" />
+                    </svg>
+                  </span>
+                </a>
+              </li>
+              <li class="link-list__item">
+                <a href="../" class="link-list__anchor">
+                  <span class="link-list__label">Main Portfolio</span>
+                  <span class="link-list__value-wrap">
+                    <span class="link-list__value">xzar-x.github.io (PL/EN)</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10" />
+                    </svg>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form
+            class="contact-form"
+            id="contact-form"
+            action="https://formspree.io/f/xeelggdp"
+            method="POST"
+          >
+            <input type="hidden" name="_subject" value="[Trading Automation] Inquiry from xzar-x.github.io/trading" />
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" required autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" required autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-subject">Exchange / Project Type</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="e.g., Bybit UTA webhook bot, WFA backtest audit, CCXT fix" required />
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message">Project Details</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Exchange, spot/futures, signal source, risk rules, or the bug you're hitting..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary" id="contact-submit">Send Project Brief</button>
+            <p class="contact-form__status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">© 2027 Jarosław Koper</p>
+      <a href="#top" class="site-footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const mainNav = document.getElementById('main-nav');
+      const navList = document.getElementById('nav-list');
+      const navToggle = document.getElementById('nav-toggle');
+      const contactForm = document.getElementById('contact-form');
+      const contactSubmit = document.getElementById('contact-submit');
+      const contactStatus = document.getElementById('contact-status');
+
+      function setMenuOpen(open) {
+        if (!mainNav || !navToggle) return;
+        mainNav.classList.toggle('is-open', open);
+        navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      }
+
+      if (mainNav && navToggle) {
+        navToggle.addEventListener('click', () => setMenuOpen(!mainNav.classList.contains('is-open')));
+        if (navList) {
+          navList.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => setMenuOpen(false));
+          });
+        }
+        document.addEventListener('click', (e) => {
+          if (mainNav.classList.contains('is-open') && !mainNav.contains(e.target) && !navToggle.contains(e.target)) {
+            setMenuOpen(false);
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && mainNav.classList.contains('is-open')) {
+            const restoreFocus = mainNav.contains(document.activeElement);
+            setMenuOpen(false);
+            if (restoreFocus) navToggle.focus();
+          }
+        });
+      }
+
+      const sections = ['packages', 'proof', 'standards', 'contact']
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+      const navLinks = Array.from(document.querySelectorAll('.site-nav__link'));
+      if (sections.length && navLinks.length) {
+        const updateSpy = () => {
+          const nearBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4;
+          const trigger = window.scrollY + window.innerHeight * 0.35;
+          let activeId = nearBottom ? sections[sections.length - 1].id : '';
+          if (!nearBottom) {
+            sections.forEach((s) => {
+              if (s.offsetTop <= trigger) activeId = s.id;
+            });
+          }
+          navLinks.forEach((link) => {
+            link.classList.toggle('is-active', activeId !== '' && link.getAttribute('href') === `#${activeId}`);
+          });
+        };
+        window.addEventListener('scroll', updateSpy, { passive: true });
+        updateSpy();
+      }
+
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.querySelectorAll('a[href="#top"]').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+        });
+      });
+
+      if (contactForm && contactSubmit && contactStatus) {
+        let isSending = false;
+        contactForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          if (isSending) return;
+          isSending = true;
+          contactSubmit.disabled = true;
+          contactSubmit.textContent = 'Sending...';
+          contactStatus.textContent = '';
+          contactStatus.className = 'contact-form__status';
+          try {
+            const res = await fetch(contactForm.action, {
+              method: 'POST',
+              body: new FormData(contactForm),
+              headers: { Accept: 'application/json' },
+            });
+            if (!res.ok) throw new Error('Request failed');
+            contactStatus.classList.add('contact-form__status--ok');
+            contactStatus.textContent = 'Brief sent. I will reply with a scope and quote shortly.';
+            contactForm.reset();
+          } catch {
+            contactStatus.classList.add('contact-form__status--err');
+            contactStatus.textContent = 'Could not send message. Please try again or email jarek.koper8@gmail.com directly.';
+          } finally {
+            isSending = false;
+            contactSubmit.disabled = false;
+            contactSubmit.textContent = 'Send Project Brief';
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>
