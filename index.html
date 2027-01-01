@@ -1,973 +1,426 @@
 <!DOCTYPE html>
 <!--
-  Xzar-x Portfolio — SEO-Optimized
-  Last updated: 2026-03-19
-  lang="pl" — primary audience is Polish
+  Portfolio — Jarosław Koper
+  Last updated: 2027-01-01
 -->
-<html lang="pl" data-theme="light" data-lang="en">
+<html lang="pl" data-lang="pl">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- SEO: Unique title with keywords (< 60 chars) -->
-  <title>
-    Jarosław Koper | Inżynier Informatyki · Automatyzacja · Cyberbezpieczeństwo
-  </title>
-
-  <!-- SEO: Meta description (< 160 chars, engaging) -->
-  <meta name="description" content="Inżynier Informatyki — systemy wsparcia produkcji/UR, automatyzacja procesów, cyberbezpieczeństwo (HTB Professional) i rozwiązania AI-Assisted." />
-
-  <!-- SEO: Keywords for legacy crawlers -->
-  <meta name="keywords" content="Jarosław Koper, Xzar-x, Inżynier Informatyki, Automatyzacja, Python, Bash, Cyberbezpieczeństwo, HTB Professional, QA, UAT, TPM, AI-Assisted Engineering, GitHub" />
-
-  <!-- SEO: Allow full indexing by all bots -->
+  <title>Jarosław Koper — Strony internetowe, automatyzacje i bezpieczeństwo</title>
+  <meta name="description" content="Tworzę lekkie strony i narzędzia webowe, automatyzuję procesy biznesowe (Make, Python, API) oraz naprawiam i zabezpieczam serwisy. Faktura VAT przez Useme." />
   <meta name="robots" content="index, follow" />
-
-  <!-- SEO: Author -->
   <meta name="author" content="Jarosław Koper" />
-
-  <!-- SEO: Canonical URL (prevents duplicates) -->
   <link rel="canonical" href="https://xzar-x.github.io/" />
 
-  <!-- Open Graph — Facebook / LinkedIn / Discord -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pl_PL" />
-  <meta
-    property="og:title"
-    content="Jarosław Koper | Inżynier Informatyki · Automatyzacja · Cyberbezpieczeństwo"
-  />
-  <meta
-    property="og:description"
-    content="Inżynier Informatyki — systemy wsparcia produkcji/UR, automatyzacja procesów, cyberbezpieczeństwo (HTB Professional) i rozwiązania AI-Assisted."
-  />
-  <meta
-    property="og:image"
-    content="https://xzar-x.github.io/preview.png"
-  />
+  <meta property="og:title" content="Jarosław Koper — Strony internetowe, automatyzacje i bezpieczeństwo" />
+  <meta property="og:description" content="Lekkie strony i narzędzia webowe, automatyzacja procesów (Make, Python, API) oraz naprawa i zabezpieczanie serwisów dla firm. Rozliczenie przez Useme." />
+  <meta property="og:image" content="https://xzar-x.github.io/preview.png" />
   <meta property="og:url" content="https://xzar-x.github.io/" />
-  <meta property="og:site_name" content="Jarosław Koper Portfolio" />
+  <meta property="og:site_name" content="Jarosław Koper" />
 
-  <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta
-    name="twitter:title"
-    content="Jarosław Koper | Inżynier Informatyki · Automatyzacja · Cyberbezpieczeństwo"
-  />
-  <meta
-    name="twitter:description"
-    content="Inżynier Informatyki — systemy wsparcia produkcji/UR, automatyzacja procesów, cyberbezpieczeństwo (HTB Professional) i rozwiązania AI-Assisted."
-  />
-  <meta
-    name="twitter:image"
-    content="https://xzar-x.github.io/preview.png"
-  />
+  <meta name="twitter:title" content="Jarosław Koper — Strony internetowe, automatyzacje i bezpieczeństwo" />
+  <meta name="twitter:description" content="Lekkie strony i narzędzia webowe, automatyzacja procesów (Make, Python, API) oraz naprawa i zabezpieczanie serwisów dla firm. Rozliczenie przez Useme." />
+  <meta name="twitter:image" content="https://xzar-x.github.io/preview.png" />
 
-  <!-- Favicon -->
   <link rel="shortcut icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="logo.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="logo.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="logo.png" />
-  <meta name="theme-color" content="#00ff88" />
+  <meta name="theme-color" content="#F6F5F0" />
   <link rel="manifest" href="manifest.json" />
 
-  <!-- Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+
   <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <a href="#main-content" class="skip-link" data-i18n="skip">Przejdź do treści</a>
 
-  <!-- ====== CUSTOM CURSOR (desktop only, hidden on touch) ====== -->
-  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
-  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
-
-  <!-- ====== NOISE GRAIN OVERLAY ====== -->
-  <div class="noise-overlay" aria-hidden="true"></div>
-
-  <!-- ====== HEADER ====== -->
-  <header class="header" role="banner">
-    <!-- Scroll progress bar — fills left→right on scroll -->
-    <div
-      id="scroll-progress"
-      class="scroll-progress"
-      aria-hidden="true"
-    ></div>
-
-    <div class="container">
-      <a href="#" class="logo" aria-label="Home">
-        <img src="logo.png" alt="Xzar-x Logo" class="logo__img" />
-        <span class="logo__text">Jarosław Koper — IT &amp; Automatyzacja</span>
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand">
+        <img src="logo.png" alt="" class="brand__logo" width="28" height="28" />
+        <span class="brand__name">Jarosław Koper</span>
       </a>
 
-      <!-- Main Navigation -->
-      <nav class="nav" id="main-nav" aria-label="Main navigation">
-        <button
-          class="nav__hamburger"
-          id="nav-hamburger"
-          aria-label="Toggle menu"
-          aria-expanded="false"
-        >
-          <span class="nav__hamburger-bar"></span>
-          <span class="nav__hamburger-bar"></span>
-          <span class="nav__hamburger-bar"></span>
-        </button>
-        <ul class="nav__list" id="nav-list">
-          <li class="nav__item">
-            <a
-              href="#about"
-              class="nav__link"
-              data-i18n="nav.about"
-            >O mnie</a>
-          </li>
-          <li class="nav__item">
-            <a
-              href="#projects"
-              class="nav__link"
-              data-i18n="nav.portfolio"
-            >Portfolio</a>
-          </li>
-          <li class="nav__item">
-            <a
-              href="#contact"
-              class="nav__link"
-              data-i18n="nav.contact"
-            >Kontakt</a>
-          </li>
+      <nav class="site-nav" id="main-nav" aria-label="Nawigacja główna">
+        <ul class="site-nav__list" id="nav-list">
+          <li><a href="#services" class="site-nav__link" data-i18n="nav.services">Usługi</a></li>
+          <li><a href="#projects" class="site-nav__link" data-i18n="nav.projects">Projekty</a></li>
+          <li><a href="#about" class="site-nav__link" data-i18n="nav.about">O mnie</a></li>
+          <li><a href="#contact" class="site-nav__link" data-i18n="nav.contact">Kontakt</a></li>
         </ul>
       </nav>
 
-      <!-- Language Toggle -->
-      <button
-        class="lang-toggle"
-        id="lang-toggle"
-        aria-label="Switch language"
-      >
-        <span class="lang-toggle__flag" data-lang-active="en">🇬🇧</span>
-        <span class="lang-toggle__flag" data-lang-active="pl">🇵🇱</span>
-      </button>
-
-      <div class="header__controls">
-        <!-- Theme Toggle -->
-        <div
-          class="theme-toggle"
-          id="theme-toggle"
-          role="button"
-          tabindex="0"
-          aria-label="Toggle theme"
-        >
-          <span class="theme-toggle__label">Trust</span>
-          <span class="theme-toggle__track"></span>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Wybór języka">
+          <button type="button" class="lang-switch__btn" data-set-lang="pl" aria-pressed="true">PL</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" class="lang-switch__btn" data-set-lang="en" aria-pressed="false">EN</button>
         </div>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-list"
+          aria-label="Otwórz menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <main id="main-content" role="main">
-
-    <!-- ====== HERO ====== -->
-    <section class="hero" id="hero">
-      <!-- Matrix / particle canvas — visible in dark mode -->
-      <canvas
-        id="hero-canvas"
-        class="hero__canvas"
-        aria-hidden="true"
-      ></canvas>
-
-      <!-- Background effects -->
-      <div class="hero__grid" aria-hidden="true"></div>
-      <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
-      <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
-
-      <div class="hero__content container">
-        <span
-          class="hero__badge"
-          data-i18n="hero.badge"
-        >IT Engineer · AI-Assisted Builder</span>
-
-        <h1 class="hero__title">
-          <span
-            class="glitch"
-            data-text="Designing IT Systems."
-            data-i18n="hero.title1"
-          >Designing IT Systems.</span>
-          <br />
-          <span
-            class="highlight glitch"
-            data-text="Automating Workflows."
-            data-i18n="hero.title2"
-          >Automating Workflows.</span>
-        </h1>
-
-        <p class="hero__subtitle" data-i18n="hero.subtitle">
-          From industrial maintenance tools and web apps to
-          Python automation and security testing — I turn
-          real-world problems into working solutions.
-        </p>
-
-        <a href="#services" class="hero__cta" data-i18n="hero.cta">
-          See What I Do&ensp;↓
-        </a>
-      </div>
-    </section>
-
-    <!-- ====== ABOUT ME ====== -->
-    <section class="about" id="about">
+  <main id="main-content">
+    <section class="hero">
       <div class="container">
-        <div class="section-heading reveal">
-          <span
-            class="section-heading__tag"
-            data-i18n="about.tag"
-          >About</span>
-          <h2
-            class="section-heading__title"
-            data-i18n="about.title"
-          >O mnie</h2>
-        </div>
-
-        <div class="about__layout reveal">
-          <div class="about__photo-wrapper">
-            <img
-              src="photo.jpg"
-              alt="Jarosław Koper — Inżynier Informatyki i Automatyzacja"
-              class="about__photo"
-            />
-          </div>
-
-          <div class="about__text">
-            <p class="about__intro" data-i18n="about.intro">
-              Inżynier Informatyki (WSTiE, 2012) z ponad
-              14-letnim doświadczeniem w środowisku technicznym
-              i Utrzymania Ruchu (Oracle EBS, Teta ME, backup/recovery)
-              oraz twórca narzędzi w modelu AI-Assisted Engineering.
-            </p>
-
-            <h3
-              class="about__subtitle"
-              data-i18n="about.specLabel"
-            >Obszary praktyki:</h3>
-
-            <ul class="about__list">
-              <li
-                class="about__list-item reveal"
-                data-i18n="about.spec1"
-              >
-                ✅ Architektura i Wdrożenia AI-Assisted: Projektuję
-                wymagania, architekturę i logikę narzędzi biznesowych
-                (TPM/UR, aplikacje webowe, WordPress), dostarczając
-                gotowe rozwiązania we współpracy z AI.
-              </li>
-              <li
-                class="about__list-item reveal"
-                data-i18n="about.spec2"
-              >
-                ✅ Automatyzacja i Integracje: Usprawniam procesy za
-                pomocą Pythona, Basha, REST API, webhooków oraz platform
-                no-code/low-code (Make, Tally, CRM).
-              </li>
-              <li
-                class="about__list-item reveal"
-                data-i18n="about.spec3"
-              >
-                ✅ Cyberbezpieczeństwo i QA/UAT: Praktyczne testy
-                bezpieczeństwa i analiza podatności (Hack The Box Rank:
-                Professional, 40 odznak Academy) oraz rygorystyczna
-                weryfikacja QA/UAT.
-              </li>
-            </ul>
-
-            <h3
-              class="about__subtitle"
-              data-i18n="about.whyLabel"
-            >Jak pracuję:</h3>
-
-            <ul class="about__list">
-              <li
-                class="about__list-item reveal"
-                data-i18n="about.why1"
-              >
-                🎯 Rola Architekta i Testera: Zamiast pisać kod ręcznie
-                linijka po linijce, odpowiadam za specyfikację, obsługę
-                przypadków brzegowych, testy QA/UAT i wdrożenie.
-              </li>
-              <li
-                class="about__list-item reveal"
-                data-i18n="about.why2"
-              >
-                🎯 Doświadczenie UR i IT Support: Lata pracy w
-                środowisku produkcyjnym (Oracle EBS, Teta ME, backup i
-                odzyskiwanie danych) pozwalają mi skutecznie łączyć
-                biznes i IT.
-              </li>
-              <li
-                class="about__list-item reveal"
-                data-i18n="about.why3"
-              >
-                🎯 Dzielenie się Wiedzą: Prowadzę kanał YouTube
-                (@xzar206, 185k+ wyświetleń) oraz rozwijam narzędzia
-                w portfolio na GitHubie.
-              </li>
-            </ul>
-
-            <p class="about__cta-text" data-i18n="about.ctaText">
-              Sprawdź moje projekty poniżej — od przemysłowego systemu
-              PONAR Maintenance Manager &amp; TPM i FocusTradera po
-              narzędzia CLI oraz automatyzacje procesów.
-            </p>
-          </div>
+        <h1 class="hero__title" data-i18n="hero.title">Strony internetowe, automatyzacje i naprawa systemów dla firm.</h1>
+        <p class="hero__lead" data-i18n="hero.lead">Tworzę lekkie strony i narzędzia webowe, automatyzuję powtarzalne procesy (Make, Python, API) oraz naprawiam i zabezpieczam istniejące serwisy. Konkretny zakres, testy przed wdrożeniem i faktura VAT przez Useme.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary" data-i18n="hero.ctaPrimary">Napisz w sprawie projektu</a>
+          <a href="#projects" class="btn btn--secondary" data-i18n="hero.ctaSecondary">Zobacz realizacje</a>
         </div>
       </div>
     </section>
 
-    <!-- ====== STATS STRIP ====== -->
-    <section class="stats" id="stats" aria-label="Statistics">
+    <section class="section" id="services">
       <div class="container">
-        <div class="stats__grid">
-
-          <div class="stats__item reveal">
-            <div class="stats__number-wrap">
-              <span
-                class="stats__num"
-                data-count="14"
-              >0</span>
-              <span class="stats__suffix">+</span>
-            </div>
-            <span
-              class="stats__label"
-              data-i18n="stats.years"
-            >lat w technice i UR</span>
-          </div>
-
-          <div class="stats__item reveal">
-            <div class="stats__number-wrap">
-              <span
-                class="stats__num"
-                data-count="10"
-              >0</span>
-              <span class="stats__suffix">+</span>
-            </div>
-            <span
-              class="stats__label"
-              data-i18n="stats.projects"
-            >projektów w portfolio</span>
-          </div>
-
-          <div class="stats__item reveal">
-            <div class="stats__number-wrap">
-              <span
-                class="stats__num"
-                data-count="20"
-              >0</span>
-              <span class="stats__suffix">+</span>
-            </div>
-            <span
-              class="stats__label"
-              data-i18n="stats.htb"
-            >maszyn Hack The Box</span>
-          </div>
-
-          <div class="stats__item reveal">
-            <div class="stats__number-wrap">
-              <span
-                class="stats__num"
-                data-count="185"
-              >0</span>
-              <span class="stats__suffix">k+</span>
-            </div>
-            <span
-              class="stats__label"
-              data-i18n="stats.yt"
-            >wyświetleń na YouTube</span>
-          </div>
-
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="services.title">Usługi</h2>
         </div>
+
+        <ol class="service-list">
+          <li class="service-row">
+            <span class="service-row__num">01</span>
+            <h3 class="service-row__title" data-i18n="services.s1.title">Strony internetowe i narzędzia webowe</h3>
+            <p class="service-row__desc" data-i18n="services.s1.desc">WordPress bez zbędnych wtyczek, dedykowane aplikacje PHP/JS oraz narzędzia firmowe działające także offline. Prosta obsługa treści i przejrzysty kod bez nadmiarowych zależności.</p>
+          </li>
+          <li class="service-row">
+            <span class="service-row__num">02</span>
+            <h3 class="service-row__title" data-i18n="services.s2.title">Automatyzacje procesów i integracje</h3>
+            <p class="service-row__desc" data-i18n="services.s2.desc">Łączenie formularzy, CRM, generatorów PDF i poczty e-mail. Skrypty Python i Bash, webhooki, integracje REST API oraz scenariusze Make eliminujące ręczne przepisywanie danych.</p>
+          </li>
+          <li class="service-row">
+            <span class="service-row__num">03</span>
+            <h3 class="service-row__title" data-i18n="services.s3.title">Naprawa, optymalizacja i bezpieczeństwo stron</h3>
+            <p class="service-row__desc" data-i18n="services.s3.desc">Usuwanie awarii, przyśpieszanie wolnych serwisów, przegląd konfiguracji i podstawowych podatności oraz rzetelne testy QA/UAT przed publikacją zmian.</p>
+          </li>
+        </ol>
+
+        <p class="section__note" data-i18n="services.note">Rozliczenie na podstawie faktury VAT przez Useme. Wycena po krótkim opisie problemu.</p>
       </div>
     </section>
 
-    <!-- ====== SERVICES ====== -->
-    <section class="services" id="services">
+    <section class="section" id="projects">
       <div class="container">
-        <div class="section-heading reveal">
-          <span
-            class="section-heading__tag"
-            data-i18n="services.tag"
-          >Competencies</span>
-          <h2
-            class="section-heading__title"
-            data-i18n="services.title"
-          >What I Bring to the Table</h2>
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="projects.title">Projekty</h2>
+
+          <div class="tabs" role="tablist" aria-label="Kategorie projektów">
+            <button
+              type="button"
+              class="tab-btn is-active"
+              id="tab-business"
+              role="tab"
+              aria-selected="true"
+              aria-controls="panel-business"
+              data-tab="business"
+              data-i18n="projects.tabBusiness"
+            >Realizacje i automatyzacje</button>
+            <button
+              type="button"
+              class="tab-btn"
+              id="tab-oss"
+              role="tab"
+              aria-selected="false"
+              aria-controls="panel-oss"
+              data-tab="oss"
+              data-i18n="projects.tabOss"
+            >Open Source, Security &amp; Trading</button>
+          </div>
         </div>
 
-        <div class="services__grid">
-          <!-- Card 1 -->
-          <article class="service-card reveal">
-            <span class="service-card__number">01.</span>
-            <span
-              class="service-card__icon"
-              aria-hidden="true"
-            >🌐</span>
-            <h3
-              class="service-card__title"
-              data-i18n="services.web.title"
-            >Business &amp; Maintenance Tools</h3>
-            <p
-              class="service-card__desc"
-              data-i18n="services.web.desc"
-            >
-              TPM &amp; lubrication management systems,
-              offline-capable web/PWA apps, and custom
-              WordPress setups designed from real
-              operational needs.
-            </p>
-          </article>
-
-          <!-- Card 2 — featured -->
-          <article class="service-card service-card--featured reveal">
-            <span class="service-card__number">02.</span>
-            <span
-              class="service-card__icon"
-              aria-hidden="true"
-            >🤖</span>
-            <h3
-              class="service-card__title"
-              data-i18n="services.bots.title"
-            >Automation &amp; API Integrations</h3>
-            <p
-              class="service-card__desc"
-              data-i18n="services.bots.desc"
-            >
-              Python &amp; Bash scripts, REST API
-              integrations, webhooks, and Make workflows
-              that eliminate manual, repetitive tasks.
-            </p>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="service-card reveal">
-            <span class="service-card__number">03.</span>
-            <span
-              class="service-card__icon"
-              aria-hidden="true"
-            >🛡️</span>
-            <h3
-              class="service-card__title"
-              data-i18n="services.sec.title"
-            >Cybersecurity &amp; QA</h3>
-            <p
-              class="service-card__desc"
-              data-i18n="services.sec.desc"
-            >
-              HTB Rank: Professional (40 Academy badges),
-              vulnerability analysis, security tooling,
-              and structured QA/UAT testing before
-              deployment.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====== PROJECTS ====== -->
-    <section class="projects" id="projects">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span
-            class="section-heading__tag"
-            data-i18n="projects.tag"
-          >Projects</span>
-          <h2
-            class="section-heading__title"
-            data-i18n="projects.title"
-          >My Projects</h2>
-        </div>
-
-        <div class="projects__grid">
-
-          <!-- PONAR Maintenance Manager & TPM -->
-          <a href="#projects" class="project-card reveal">
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >🏭</span>
-              <span class="project-card__lang">JS / Offline Web</span>
-            </div>
-            <h3 class="project-card__title">
-              PONAR Maintenance Manager &amp; TPM
-            </h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.ponar.desc"
-            >
-              Cyfrowa baza smarowania (113 maszyn KŚT,
-              84 środki) zmigrowana z Excel/VBA oraz
-              system generowania kart instrukcji i
-              checklist TPM (PDF A4) wdrożone w zakładzie
-              produkcyjnym.
-            </p>
-          </a>
-
-          <!-- ShadowMap -->
-          <a
-            href="https://github.com/Xzar-x/shadowmap"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-card reveal"
-          >
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >⚔️</span>
-              <span class="project-card__lang">Python</span>
-            </div>
-            <h3 class="project-card__title">ShadowMap</h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.shadowmap.desc"
-            >
-              Automated recon &amp; reporting
-              toolkit for Bug Bounty hunting.
-              Reconnaissance, enumeration and
-              report generation in one CLI.
-            </p>
-          </a>
-
-          <!-- FocusTrader -->
-          <a
-            href="https://www.focustrader.pl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-card reveal"
-          >
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >📈</span>
-              <span class="project-card__lang">PHP / MySQL</span>
-            </div>
-            <h3 class="project-card__title">FocusTrader</h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.focustrader.desc"
-            >
-              Custom SMC-based trading assistant
-              — smart money concepts analysis,
-              automated signals and position
-              management.
-            </p>
-          </a>
-
-          <!-- VulnMap -->
-          <a
-            href="https://github.com/Xzar-x/vulnmap"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-card reveal"
-          >
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >🗺️</span>
-              <span class="project-card__lang">Python</span>
-            </div>
-            <h3 class="project-card__title">VulnMap</h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.vulnmap.desc"
-            >
-              Vulnerability mapping tool — scan,
-              identify and catalog security
-              weaknesses across network
-              infrastructure.
-            </p>
-          </a>
-
-          <!-- HashMap -->
-          <a
-            href="https://github.com/Xzar-x/hashmap"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-card reveal"
-          >
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >🔐</span>
-              <span class="project-card__lang">Python</span>
-            </div>
-            <h3 class="project-card__title">HashMap</h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.hashmap.desc"
-            >
-              Hash identification &amp; cracking
-              utility — recognize hash types and
-              run dictionary/brute-force attacks.
-            </p>
-          </a>
-
-          <!-- Dotfiles Backup -->
-          <a
-            href="https://github.com/Xzar-x/github-release-dotfiles-backup"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-card reveal"
-          >
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >💾</span>
-              <span class="project-card__lang">Shell</span>
-            </div>
-            <h3 class="project-card__title">Dotfiles Backup</h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.dotfiles.desc"
-            >
-              Automated dotfiles backup via
-              GitHub Releases — version-controlled
-              config snapshots with one command.
-            </p>
-          </a>
-
-          <!-- ZdrowieNaBis -->
-          <a
-            href="https://zdrowienabis.pl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-card reveal"
-          >
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >🌿</span>
-              <span class="project-card__lang">WordPress</span>
-            </div>
-            <h3 class="project-card__title">ZdrowieNaBis</h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.zdrowie.desc"
-            >
-              Professional WP site for the eco
-              industry. Dedicated lightweight
-              theme, zero bloatware,
-              performance-optimized with
-              ACF-powered content management.
-            </p>
-          </a>
-
-          <!-- EduTools -->
-          <a
-            href="https://edu.focustrader.pl"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-card reveal"
-          >
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >🎓</span>
-              <span class="project-card__lang">PHP / MySQL</span>
-            </div>
-            <h3 class="project-card__title">EduTools</h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.edutools.desc"
-            >
-              EdTech app streamlining classroom
-              lessons. RWD interface for
-              interactive whiteboards, pure
-              PHP/MySQL backend. Deployed and
-              actively used in a school.
-            </p>
-          </a>
-
-          <!-- EchoSolver -->
-          <a href="#" class="project-card reveal">
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >♿</span>
-              <span class="project-card__lang">Python</span>
-            </div>
-            <h3 class="project-card__title">EchoSolver</h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.echosolver.desc"
-            >
-              Accessibility tool removing
-              barriers for blind users. Automates
-              CAPTCHA using a hybrid engine
-              (Neural/API) with 100% accuracy.
-              Full NVDA integration &amp;
-              One-File EXE (Zero-Config).
-            </p>
-          </a>
-
-          <!-- Leady na autopilocie -->
-          <a href="#" class="project-card reveal">
-            <div class="project-card__header">
-              <span
-                class="project-card__icon"
-                aria-hidden="true"
-              >⚡</span>
-              <span class="project-card__lang">Make / Tally</span>
-            </div>
-            <h3 class="project-card__title">
-              Leady na autopilocie
-            </h3>
-            <p
-              class="project-card__desc"
-              data-i18n="projects.autopilot.desc"
-            >
-              Automatyzacja lead magnet dla coacha
-              liderskiego: quiz diagnostyczny
-              (Tally) → scoring (Make) →
-              spersonalizowany raport PDF
-              (PDFMonkey) → email do uczestnika
-              → zapis do CRM (MailerLite).
-            </p>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ====== LINKS / CONNECT ====== -->
-    <section class="links" id="links">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span
-            class="section-heading__tag"
-            data-i18n="links.tag"
-          >Connect</span>
-          <h2
-            class="section-heading__title"
-            data-i18n="links.title"
-          >Find Me Online</h2>
-        </div>
-
-        <div class="links__grid">
-
-          <!-- GitHub -->
-          <a
-            href="https://github.com/Xzar-x"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="link-card reveal"
-          >
-            <span class="link-card__icon" aria-hidden="true">💻</span>
-            <div class="link-card__info">
-              <span class="link-card__name">GitHub</span>
-              <span class="link-card__url">
-                github.com/Xzar-x
-              </span>
-            </div>
-          </a>
-
-          <!-- YouTube -->
-          <a
-            href="https://youtube.com/@xzar206"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="link-card reveal"
-          >
-            <span class="link-card__icon" aria-hidden="true">🎬</span>
-            <div class="link-card__info">
-              <span class="link-card__name">YouTube</span>
-              <span class="link-card__url">
-                youtube.com/@xzar206
-              </span>
-            </div>
-          </a>
-
-          <!-- Hack The Box -->
-          <a
-            href="https://profile.hackthebox.com/profile/019dd54d-20b2-70a5-82a4-84a3a57f95a9"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="link-card reveal"
-          >
-            <span class="link-card__icon" aria-hidden="true">📦</span>
-            <div class="link-card__info">
-              <span class="link-card__name">Hack The Box</span>
-              <span class="link-card__url">profile.hackthebox.com</span>
-            </div>
-          </a>
-
-          <!-- Email -->
-          <a
-            href="mailto:jarek.koper8@gmail.com"
-            class="link-card reveal"
-          >
-            <span class="link-card__icon" aria-hidden="true">✉️</span>
-            <div class="link-card__info">
-              <span class="link-card__name">Email</span>
-              <span class="link-card__url">jarek.koper8@gmail.com</span>
-            </div>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ====== CONTACT FORM ====== -->
-    <section class="contact" id="contact">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span
-            class="section-heading__tag"
-            data-i18n="contact.tag"
-          >Contact</span>
-          <h2
-            class="section-heading__title"
-            data-i18n="contact.title"
-          >Get In Touch</h2>
-        </div>
-
-        <form
-          class="contact__form reveal"
-          id="contact-form"
-          action="https://formspree.io/f/xeelggdp"
-          method="POST"
+        <div
+          id="panel-business"
+          class="project-list"
+          role="tabpanel"
+          aria-labelledby="tab-business"
+          data-panel="business"
         >
-          <div class="contact__row">
-            <div class="contact__field">
-              <label
-                for="contact-name"
-                data-i18n="contact.name"
-              >Name</label>
-              <input
-                type="text"
-                id="contact-name"
-                name="name"
-                required
-                autocomplete="name"
-              />
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">Leady na autopilocie</h3>
+              <span class="project-row__status" data-i18n="projects.statusClient">Wdrożenie klienckie</span>
+              <p class="project-row__tags">Make · Tally · PDFMonkey · MailerLite</p>
             </div>
-            <div class="contact__field">
-              <label
-                for="contact-email"
-                data-i18n="contact.email"
-              >Email</label>
-              <input
-                type="email"
-                id="contact-email"
-                name="email"
-                required
-                autocomplete="email"
-              />
+            <p class="project-row__desc" data-i18n="projects.autopilot.desc">Automatyzacja lead magnet dla coacha liderskiego: quiz diagnostyczny (Tally) → scoring (Make) → spersonalizowany raport PDF (PDFMonkey) → e-mail do uczestnika → zapis do CRM (MailerLite). Cały proces działa bez ręcznej obsługi.</p>
+          </article>
+
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">
+                <a href="https://zdrowienabis.pl" class="project-row__link" target="_blank" rel="noopener noreferrer">
+                  ZdrowieNaBis
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </h3>
+              <p class="project-row__tags">WordPress · ACF · PHP</p>
             </div>
-          </div>
+            <p class="project-row__desc" data-i18n="projects.zdrowie.desc">Potrzeba lekkiego serwisu dla branży eko bez ciężkich page-builderów. Dedykowany motyw WordPress z zarządzaniem treścią przez ACF i czysty PHP. Szybkie ładowanie, prosta edycja i brak zbędnych wtyczek.</p>
+          </article>
 
-          <div class="contact__field">
-            <label
-              for="contact-subject"
-              data-i18n="contact.subject"
-            >Subject</label>
-            <input
-              type="text"
-              id="contact-subject"
-              name="subject"
-              required
-            />
-          </div>
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">
+                <a href="https://edu.focustrader.pl" class="project-row__link" target="_blank" rel="noopener noreferrer">
+                  EduTools
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </h3>
+              <p class="project-row__tags">PHP · MySQL · RWD</p>
+            </div>
+            <p class="project-row__desc" data-i18n="projects.edutools.desc">Brak prostego narzędzia do prowadzenia zajęć na tablicy interaktywnej. Aplikacja webowa w czystym PHP/MySQL z responsywnym układem pod duże ekrany. Wdrożona i na co dzień używana w szkole.</p>
+          </article>
 
-          <div class="contact__field">
-            <label
-              for="contact-message"
-              data-i18n="contact.message"
-            >Message</label>
-            <textarea
-              id="contact-message"
-              name="message"
-              rows="5"
-              required
-            ></textarea>
-          </div>
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">EchoSolver</h3>
+              <span class="project-row__status" data-i18n="projects.statusDesktop">Narzędzie desktopowe</span>
+              <p class="project-row__tags">Python · NVDA · One-File EXE</p>
+            </div>
+            <p class="project-row__desc" data-i18n="projects.echosolver.desc">Bariera dostępności CAPTCHA dla osób niewidomych. Hybrydowe narzędzie w Pythonie (silnik lokalny i API) z obsługą czytnika ekranu NVDA, spakowane do pojedynczego pliku EXE. Działa bez ręcznej konfiguracji.</p>
+          </article>
 
-          <button
-            type="submit"
-            class="contact__btn"
-            data-i18n="contact.send"
-          >📩 Send Message</button>
-          <p
-            class="contact__status"
-            id="contact-status"
-          ></p>
-        </form>
-      </div>
-    </section>
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">PONAR Maintenance Manager &amp; TPM</h3>
+              <span class="project-row__status" data-i18n="projects.statusIndustrial">Wdrożenie produkcyjne</span>
+              <p class="project-row__tags">JavaScript · Offline Web · PDF A4</p>
+            </div>
+            <p class="project-row__desc" data-i18n="projects.ponar.desc">Rozproszone arkusze Excel/VBA utrudniały codzienną pracę Utrzymania Ruchu. Migracja 113 maszyn KŚT i 84 środków smarnych do aplikacji offline w JS z generatorem kart instrukcji i list kontrolnych TPM w formacie PDF A4.</p>
+          </article>
+        </div>
 
-    <!-- ====== HIRE / COLLABORATION CTA ====== -->
-    <section class="hire" id="hire">
-      <div class="container">
-        <div class="hire__content reveal">
-          <h2
-            class="hire__title glitch"
-            data-text=""
-            data-i18n="hire.title"
-          >Open to IT Collaboration</h2>
-          <p class="hire__subtitle" data-i18n="hire.subtitle">
-            Looking for an IT Engineer combining
-            production/maintenance domain experience,
-            automation, and security testing? Send me a
-            message.
-          </p>
-          <a
-            href="#contact"
-            class="hire__btn"
-            data-i18n="hire.btn"
-          >📩 Get in Touch</a>
+        <div
+          id="panel-oss"
+          class="project-list"
+          role="tabpanel"
+          aria-labelledby="tab-oss"
+          data-panel="oss"
+          hidden
+        >
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">
+                <a href="https://github.com/Xzar-x/shadowmap" class="project-row__link" target="_blank" rel="noopener noreferrer">
+                  ShadowMap
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </h3>
+              <p class="project-row__tags">Python · CLI</p>
+            </div>
+            <p class="project-row__desc" data-i18n="projects.shadowmap.desc">Rozbite etapy rekonesansu w testach bug bounty. Narzędzie CLI w Pythonie łączące enumerację celów i automatyczne generowanie raportów. Krótszy czas przygotowania audytu w jednym poleceniu.</p>
+          </article>
+
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">
+                <a href="https://github.com/Xzar-x/vulnmap" class="project-row__link" target="_blank" rel="noopener noreferrer">
+                  VulnMap
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </h3>
+              <p class="project-row__tags">Python · Security</p>
+            </div>
+            <p class="project-row__desc" data-i18n="projects.vulnmap.desc">Ręczne zbieranie wyników skanów podatności w sieci. Skrypt w Pythonie wspierający skanowanie, identyfikację i katalogowanie słabych punktów infrastruktury. Uporządkowana lista wykrytych zagrożeń do naprawy.</p>
+          </article>
+
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">
+                <a href="https://github.com/Xzar-x/hashmap" class="project-row__link" target="_blank" rel="noopener noreferrer">
+                  HashMap
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </h3>
+              <p class="project-row__tags">Python · CLI</p>
+            </div>
+            <p class="project-row__desc" data-i18n="projects.hashmap.desc">Konieczność szybkiego sprawdzania nieznanych skrótów w testach haseł. Narzędzie CLI w Pythonie do rozpoznawania typów hashy oraz uruchamiania ataków słownikowych i brute-force.</p>
+          </article>
+
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">
+                <a href="https://www.focustrader.pl" class="project-row__link" target="_blank" rel="noopener noreferrer">
+                  FocusTrader
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </h3>
+              <p class="project-row__tags">PHP · MySQL</p>
+            </div>
+            <p class="project-row__desc" data-i18n="projects.focustrader.desc">Potrzeba usystematyzowania analizy wykresów i kontroli ryzyka pozycji. Własna aplikacja webowa w PHP i MySQL wspierająca ocenę struktury rynku, filtrowanie setupów oraz dziennik pozycji.</p>
+          </article>
+
+          <article class="project-row">
+            <div class="project-row__meta">
+              <h3 class="project-row__title">
+                <a href="https://github.com/Xzar-x/github-release-dotfiles-backup" class="project-row__link" target="_blank" rel="noopener noreferrer">
+                  Dotfiles Backup
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10" />
+                  </svg>
+                </a>
+              </h3>
+              <p class="project-row__tags">Bash · GitHub Releases</p>
+            </div>
+            <p class="project-row__desc" data-i18n="projects.dotfiles.desc">Ryzyko utraty konfiguracji środowiska Linux po awarii lub zmianie sprzętu. Skrypt Bash pakujący i archiwizujący pliki konfiguracyjne do wersjonowanych wydań GitHub Releases jednym poleceniem.</p>
+          </article>
         </div>
       </div>
     </section>
 
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="about.title">O mnie</h2>
+        </div>
+
+        <div class="about-grid">
+          <img src="photo.jpg" alt="Jarosław Koper" class="about__photo" width="240" height="300" loading="lazy" />
+
+          <div class="about__body">
+            <p data-i18n="about.p1">Jestem Inżynierem Informatyki (WSTiE, 2012) z ponad 14-letnim doświadczeniem technicznym w środowisku produkcyjnym, Utrzymaniu Ruchu (Oracle EBS, Teta ME, backup i odzyskiwanie danych) oraz wsparciu IT.</p>
+            <p data-i18n="about.p2">W projektach odpowiadam za analizę problemu, architekturę rozwiązania, automatyzację, testy QA/UAT i wdrożenie. Praktyczne umiejętności z zakresu bezpieczeństwa rozwijam na Hack The Box (ranga Professional, 40 odznak Academy), co bezpośrednio przekłada się na jakość audytów i konfiguracji.</p>
+
+            <dl class="facts-list">
+              <div class="facts-list__row">
+                <dt data-i18n="about.fact1.k">Wykształcenie</dt>
+                <dd data-i18n="about.fact1.v">Inżynier Informatyki, WSTiE, 2012</dd>
+              </div>
+              <div class="facts-list__row">
+                <dt data-i18n="about.fact2.k">Staż techniczny</dt>
+                <dd data-i18n="about.fact2.v">14+ lat — produkcja, Utrzymanie Ruchu, wsparcie IT</dd>
+              </div>
+              <div class="facts-list__row">
+                <dt data-i18n="about.fact3.k">Rozliczenie</dt>
+                <dd data-i18n="about.fact3.v">Faktura VAT przez Useme</dd>
+              </div>
+              <div class="facts-list__row">
+                <dt data-i18n="about.fact4.k">Publikacje</dt>
+                <dd data-i18n="about.fact4.v">YouTube @xzar206 — 185k+ wyświetleń</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title" data-i18n="contact.title">Kontakt</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p class="contact-info__lead" data-i18n="contact.lead">Opisz krótko problem, cel lub planowaną automatyzację. Wrócę z propozycją zakresu i wyceną. Współpracę rozliczam na podstawie faktury VAT przez Useme.</p>
+
+            <ul class="link-list">
+              <li class="link-list__item">
+                <a href="mailto:jarek.koper8@gmail.com" class="link-list__anchor">
+                  <span class="link-list__label">Email</span>
+                  <span class="link-list__value">jarek.koper8@gmail.com</span>
+                </a>
+              </li>
+              <li class="link-list__item">
+                <a href="https://github.com/Xzar-x" class="link-list__anchor" target="_blank" rel="noopener noreferrer">
+                  <span class="link-list__label">GitHub</span>
+                  <span class="link-list__value">github.com/Xzar-x</span>
+                </a>
+              </li>
+              <li class="link-list__item">
+                <a href="https://youtube.com/@xzar206" class="link-list__anchor" target="_blank" rel="noopener noreferrer">
+                  <span class="link-list__label">YouTube</span>
+                  <span class="link-list__value">youtube.com/@xzar206</span>
+                </a>
+              </li>
+              <li class="link-list__item">
+                <a href="https://profile.hackthebox.com/profile/019dd54d-20b2-70a5-82a4-84a3a57f95a9" class="link-list__anchor" target="_blank" rel="noopener noreferrer">
+                  <span class="link-list__label">Hack The Box</span>
+                  <span class="link-list__value">profile.hackthebox.com</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form
+            class="contact-form"
+            id="contact-form"
+            action="https://formspree.io/f/xeelggdp"
+            method="POST"
+          >
+            <div class="form-row">
+              <div class="form-field">
+                <label for="contact-name" data-i18n="contact.name">Imię</label>
+                <input type="text" id="contact-name" name="name" required autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label for="contact-email" data-i18n="contact.email">E-mail</label>
+                <input type="email" id="contact-email" name="email" required autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="contact-subject" data-i18n="contact.subject">Temat</label>
+              <input type="text" id="contact-subject" name="subject" required />
+            </div>
+
+            <div class="form-field">
+              <label for="contact-message" data-i18n="contact.message">Wiadomość</label>
+              <textarea id="contact-message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary" id="contact-submit" data-i18n="contact.send">Wyślij wiadomość</button>
+            <p class="contact-form__status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- ====== FOOTER ====== -->
-  <footer class="footer" role="contentinfo">
-    <div class="container">
-      <p data-i18n="footer.copy">
-        &copy; 2026 Xzar &mdash; All rights reserved.
-      </p>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy" data-i18n="footer.copy">© 2027 Jarosław Koper</p>
+      <a href="#top" class="site-footer__top" data-i18n="footer.top">Wróć na górę ↑</a>
     </div>
   </footer>
-
-  <!-- ====== BACK TO TOP BUTTON ====== -->
-  <button
-    id="back-to-top"
-    class="back-top"
-    aria-label="Back to top"
-  >
-    <!--
-      SVG ring: r=16 → circumference ≈ 100.53
-      stroke-dashoffset is updated by JS on scroll
-    -->
-    <svg
-      class="back-top__ring"
-      viewBox="0 0 36 36"
-      aria-hidden="true"
-    >
-      <circle
-        class="back-top__ring-track"
-        cx="18" cy="18" r="16"
-      />
-      <circle
-        class="back-top__ring-fill"
-        id="progress-ring"
-        cx="18" cy="18" r="16"
-      />
-    </svg>
-    <span class="back-top__arrow" aria-hidden="true">↑</span>
-  </button>
 
   <script src="script.js"></script>
 </body>

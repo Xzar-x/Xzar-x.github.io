@@ -1,13 +1,13 @@
 {
-  "name": "Xzar-x Portfolio",
-  "short_name": "Xzar-x",
-  "description": "Portfolio developera i pentestera — Cybersecurity, Trading SMC, Python.",
+  "name": "Jarosław Koper — Portfolio",
+  "short_name": "J. Koper",
+  "description": "Strony internetowe, automatyzacje procesów i bezpieczeństwo — Jarosław Koper.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#0d0d0d",
-  "theme_color": "#00ff88",
+  "background_color": "#F6F5F0",
+  "theme_color": "#1E4D40",
   "lang": "pl",
   "icons": [
     {
