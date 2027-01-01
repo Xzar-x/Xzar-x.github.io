@@ -22,6 +22,7 @@
       'hero.meta1': '14+ lat w technice i IT',
       'hero.meta2': 'Wycena po krótkim briefie',
       'hero.meta3': 'Faktura VAT (Useme)',
+      'hero.meta4': 'Bezpłatny szkielet demo',
       'hero.cardRole': 'Inżynier Informatyki · Automatyzacja i web',
       'hero.spec1.k': 'Zakres',
       'hero.spec1.v': 'WordPress, PHP, Make, Python, API',
@@ -41,7 +42,6 @@
       'projects.tabBusiness': 'Biznesowe',
       'projects.tabOss': 'Open source',
       'projects.statusClient': 'Realizacja dla klienta',
-      'projects.statusDesktop': 'Aplikacja desktopowa',
       'projects.statusIndustrial': 'System wewnętrzny',
       'projects.autopilot.desc': 'Automatyzacja lead magnet dla coacha liderskiego: quiz diagnostyczny (Tally) → scoring (Make) → spersonalizowany raport PDF (PDFMonkey) → e-mail do uczestnika → zapis do CRM (MailerLite). Cały proces działa bez ręcznej obsługi.',
       'projects.zdrowie.desc': 'Strona firmowa na WordPress dla branży ekologicznej wymagająca szybkiego ładowania i prostej edycji treści. Dedykowany lekki motyw z polami ACF bez ciężkich kreatorów. Efekt: czysty kod i bezproblemowa obsługa po stronie klienta.',
@@ -94,6 +94,7 @@
       'hero.meta1': '14+ years in engineering & IT',
       'hero.meta2': 'Quote after a short brief',
       'hero.meta3': 'VAT invoice (Useme)',
+      'hero.meta4': 'Free demo prototype',
       'hero.cardRole': 'Computer Science Engineer · Automation & Web',
       'hero.spec1.k': 'Scope',
       'hero.spec1.v': 'WordPress, PHP, Make, Python, API',
@@ -113,7 +114,6 @@
       'projects.tabBusiness': 'Business',
       'projects.tabOss': 'Open source',
       'projects.statusClient': 'Client project',
-      'projects.statusDesktop': 'Desktop app',
       'projects.statusIndustrial': 'Internal system',
       'projects.autopilot.desc': 'Lead magnet automation for a leadership coach: diagnostic quiz (Tally) → scoring (Make) → personalized PDF report (PDFMonkey) → participant email → CRM entry (MailerLite). Runs end to end with no manual handling.',
       'projects.zdrowie.desc': 'WordPress business site for the eco sector requiring fast load times and straightforward content editing. Custom lightweight theme with ACF fields and no heavy page builders. Result: clean codebase and easy day-to-day updates.',
@@ -299,6 +299,16 @@
     });
   }
 
+  function initScrollTopLinks() {
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.querySelectorAll('a[href="#top"]').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+      });
+    });
+  }
+
   langButtons.forEach(btn => btn.addEventListener('click', () => {
     const lang = btn.getAttribute('data-set-lang');
     if (lang === 'pl' || lang === 'en') { applyLang(lang); saveLang(lang); }
@@ -308,6 +318,7 @@
   initMenu();
   initTabs();
   initScrollSpy();
+  initScrollTopLinks();
   initContactForm();
 
   if ('serviceWorker' in navigator) {
